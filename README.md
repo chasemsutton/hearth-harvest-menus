@@ -5,6 +5,8 @@ This is for the AI (or person) working on the game, a Godot 4.5.1 web export wit
 1. **Apply the fixes** in [fixes.md](https://raw.githubusercontent.com/chasemsutton/hearth-harvest-menus/main/fixes.md). Do the overheating fix first.
 2. **Build the new menus** exactly as designed here. Every label, icon, price, color, size and position is in these files, so copy the values. Don't redraw it from the pictures, redesign it, shorten it or drop features.
 
+The game's own code isn't here. File names in fixes.md such as `farm.js` are files in the game.
+
 The design is a working web page. Godot can't run that page inside the game, so rebuild it as Godot scenes using the files below.
 
 ## Files
@@ -12,7 +14,10 @@ The design is a working web page. Godot can't run that page inside the game, so 
 | File | What it is |
 |---|---|
 | [fixes.md](https://raw.githubusercontent.com/chasemsutton/hearth-harvest-menus/main/fixes.md) | The overheating fix with code, blurry text, and small bugs |
-| [menus.json](https://raw.githubusercontent.com/chasemsutton/hearth-harvest-menus/main/menus.json) | Every page, feature, label, price, lock and button. `old_to_new` says where each old menu item moved |
+| [menus/pages.json](https://raw.githubusercontent.com/chasemsutton/hearth-harvest-menus/main/menus/pages.json) | The tabs, every page and what is on it |
+| [menus/features-1.json](https://raw.githubusercontent.com/chasemsutton/hearth-harvest-menus/main/menus/features-1.json) | Every feature, part 1 of 2: label, price, lock, text and button (starts with the Farm menu) |
+| [menus/features-2.json](https://raw.githubusercontent.com/chasemsutton/hearth-harvest-menus/main/menus/features-2.json) | Every feature, part 2 of 2: label, price, lock, text and button |
+| [menus/moved.json](https://raw.githubusercontent.com/chasemsutton/hearth-harvest-menus/main/menus/moved.json) | Where each old menu item moved (`old_to_new`) |
 | [source/data.js](https://raw.githubusercontent.com/chasemsutton/hearth-harvest-menus/main/source/data.js) | The same content as the mockup uses it |
 | [source/app.js](https://raw.githubusercontent.com/chasemsutton/hearth-harvest-menus/main/source/app.js) | All the pages and how they behave |
 | [source/styles.css](https://raw.githubusercontent.com/chasemsutton/hearth-harvest-menus/main/source/styles.css) | Exact sizes, colors and corners |
@@ -27,7 +32,7 @@ If you can use git: `git clone https://github.com/chasemsutton/hearth-harvest-me
 ## Reading the source
 
 - `X` in the data is every feature: `n` name, `i` icon, `p` price or short fact, `L` what unlocks it, `d` text, `r` facts, `a` button, `k` tiles shown inside it, `go` a page it jumps to.
-- `SC` in the code is the 23 pages. `farm()` is the farm screen, `X.menu` is the Farm menu, `sheet()` is the panel that slides up, and `M` is the tabs.
+- `SC` in the code is the 23 pages. `farm()` is the farm screen, `X.menu` and `menuLinks` are the Farm menu, `sheet()` is the panel that slides up, and `M` is the tabs.
 - Each CSS class is one reusable piece: `.t` tile, `.row` wide row, `.card` card, `.seg` switch, `.go` main button, `.pill` top pill, `.sheet` panel, `.strip` job bar. Make each one a small scene with a `StyleBoxFlat`.
 
 ## Layout files
@@ -39,7 +44,7 @@ Sizes are in pixels on a 390 px wide phone. `rect` is `[x, y, width, height]` me
 - `layout.type`: `hbox`, `vbox` or `grid`, with `gap`, `pad` (top, right, bottom, left) and `columns`. Use `HBoxContainer`, `VBoxContainer` and `GridContainer`, so it also fits other screen widths
 - `icon`: a file in `icons/`. `tint` is the color to set with `modulate` (those icons are white)
 - `text`: a `Label` with the given `font`, `size`, `weight`, `color` and `align`
-- `opens`: the feature in `menus.json` this button opens. `goes_to`: the page it jumps to
+- `opens`: the feature in `menus/` this button opens. `goes_to`: the page it jumps to
 - `clip`: cut off anything outside the rounded corners
 - `icon: "inline"`: the progress ring around the sun in the day pill. 25 px, 3 px line, `#ffcf5e` on white at 20%
 
@@ -75,8 +80,8 @@ Fonts: [Fredoka](https://fonts.google.com/specimen/Fredoka) 600 for titles, name
 
 ## Check before calling it done
 
-1. Every feature in `menus.json` under `features` can be reached.
-2. Every line in `old_to_new` leads somewhere.
+1. Every feature in `menus/` can be reached.
+2. Every line in `menus/moved.json` leads somewhere.
 3. Each screen matches its picture at 390 px wide, and nothing is cut off at 360 px.
 4. Prices and amounts come from the game. The ones here are samples from one farm, and a few are made up.
 

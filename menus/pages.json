@@ -1,0 +1,397 @@
+{
+ "about": "Every menu, page and feature in the mockup. Text is final wording. Numbers are sample values from one real farm.",
+ "speeds": [
+  1,
+  5,
+  15,
+  90
+ ],
+ "tabs": [
+  "Farm",
+  "Grow",
+  "Sell",
+  "Crew",
+  "Build",
+  "Home"
+ ],
+ "jobs": [
+  {
+   "title": "Pick beans",
+   "detail": "Bed 1, 562 lb",
+   "picture": "bed",
+   "button": "Harvest",
+   "opens": "b_bed1"
+  },
+  {
+   "title": "Pick beans",
+   "detail": "Bed 2, 562 lb",
+   "picture": "bed",
+   "button": "Harvest",
+   "opens": "b_bed2"
+  },
+  {
+   "title": "Drop off beans",
+   "detail": "300 lb in your cart",
+   "picture": "inside",
+   "button": "Drop off",
+   "opens": "b_shed"
+  },
+  {
+   "title": "Family is worn out",
+   "detail": "29% health",
+   "picture": "house",
+   "button": "Help",
+   "opens": "home/family"
+  },
+  {
+   "title": "Coop is empty",
+   "detail": "Room for 3 birds",
+   "picture": "coop",
+   "button": "Add birds",
+   "opens": "grow/animals/b_coop"
+  }
+ ],
+ "pages": {
+  "grow/beds": {
+   "tab": "Grow",
+   "page": "Beds",
+   "icon": "grow",
+   "features_in_order": [
+    "plan",
+    "b_bed1",
+    "b_bed2",
+    "sisters",
+    "seedcomp",
+    "drip",
+    "bedup",
+    "bedcmp",
+    "rot8",
+    "bed3"
+   ]
+  },
+  "grow/animals": {
+   "tab": "Grow",
+   "page": "Animals",
+   "icon": "hen",
+   "features_in_order": [
+    "chick1",
+    "chick3",
+    "rooster",
+    "feedbed",
+    "feeder",
+    "acare",
+    "coopearn",
+    "aprices",
+    "ateam",
+    "coopup",
+    "coopcmp",
+    "mvcoop",
+    "b_nursery",
+    "coop2"
+   ]
+  },
+  "grow/care": {
+   "tab": "Grow",
+   "page": "Care",
+   "icon": "sun",
+   "features_in_order": [
+    "shade",
+    "drainage",
+    "windb",
+    "roots",
+    "why",
+    "rot8",
+    "csoil",
+    "cspec",
+    "crec"
+   ]
+  },
+  "grow/supplies": {
+   "tab": "Grow",
+   "page": "Supplies",
+   "icon": "sack",
+   "features_in_order": [
+    "surplus",
+    "seedshed",
+    "feedshed",
+    "prepst",
+    "compostup",
+    "spoil",
+    "clear",
+    "seedcomp"
+   ]
+  },
+  "sell/demand": {
+   "tab": "Sell",
+   "page": "Demand",
+   "icon": "stall",
+   "features_in_order": [
+    "p_bean",
+    "p_corn",
+    "p_egg",
+    "prices",
+    "prio",
+    "missed",
+    "clear",
+    "offers",
+    "delays",
+    "fresh",
+    "vstock",
+    "kitchen"
+   ]
+  },
+  "sell/packing": {
+   "tab": "Sell",
+   "page": "Packing",
+   "icon": "sink",
+   "features_in_order": [
+    "st1",
+    "st2",
+    "st3",
+    "st4",
+    "rack",
+    "auto",
+    "ptools",
+    "psup",
+    "prepst",
+    "fresh",
+    "watch",
+    "visit",
+    "mvrack"
+   ]
+  },
+  "sell/buyers": {
+   "tab": "Sell",
+   "page": "Buyers",
+   "icon": "team",
+   "features_in_order": [
+    "by0",
+    "by1",
+    "by2",
+    "by3",
+    "by4",
+    "by5",
+    "by6",
+    "by7",
+    "boxes",
+    "coopord",
+    "buycmp"
+   ]
+  },
+  "sell/places": {
+   "tab": "Sell",
+   "page": "Places",
+   "icon": "truck",
+   "features_in_order": [
+    "b_stand",
+    "vendb",
+    "vendc",
+    "vende",
+    "market",
+    "shopoff",
+    "truck1",
+    "truck2",
+    "vstock"
+   ]
+  },
+  "sell/results": {
+   "tab": "Sell",
+   "page": "Results",
+   "icon": "chart",
+   "features_in_order": [
+    "missed",
+    "spoil",
+    "rplace",
+    "rprod",
+    "rorders",
+    "ractiv",
+    "buycmp",
+    "waste"
+   ]
+  },
+  "crew/people": {
+   "tab": "Crew",
+   "page": "People",
+   "icon": "crew",
+   "features_in_order": [
+    "w_ivy",
+    "w_leo",
+    "w_june"
+   ]
+  },
+  "crew/hiring": {
+   "tab": "Crew",
+   "page": "Hiring",
+   "icon": "plus",
+   "features_in_order": [
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "hadvice",
+    "hcmp",
+    "hrev",
+    "helpers"
+   ]
+  },
+  "crew/machines": {
+   "tab": "Crew",
+   "page": "Machines",
+   "icon": "gear",
+   "features_in_order": [
+    "drip",
+    "feeder",
+    "conveyor",
+    "prepline",
+    "packline",
+    "vending"
+   ]
+  },
+  "crew/tools": {
+   "tab": "Crew",
+   "page": "Tools",
+   "icon": "tray",
+   "features_in_order": [
+    "t1",
+    "t2",
+    "t3",
+    "c1",
+    "c2",
+    "c3"
+   ]
+  },
+  "crew/manager": {
+   "tab": "Crew",
+   "page": "Manager",
+   "icon": "list",
+   "features_in_order": [
+    "mgr",
+    "m1",
+    "m2",
+    "m3",
+    "kitchen"
+   ]
+  },
+  "build/shop": {
+   "tab": "Build",
+   "page": "Build",
+   "icon": "shop",
+   "features_in_order": [
+    "inprog",
+    "go_layout",
+    "bedup",
+    "nurseup",
+    "coopup",
+    "compostup",
+    "seedshed",
+    "feedshed",
+    "prepst",
+    "vending",
+    "drip",
+    "bed3",
+    "coop2",
+    "prepup",
+    "pond",
+    "truck1",
+    "helpers"
+   ]
+  },
+  "build/upkeep": {
+   "tab": "Build",
+   "page": "Repairs",
+   "icon": "wrench",
+   "features_in_order": [
+    "go_layout"
+   ]
+  },
+  "build/land": {
+   "tab": "Build",
+   "page": "Land",
+   "icon": "farm",
+   "features_in_order": [
+    "landbud",
+    "landnew",
+    "landcmp",
+    "landdes",
+    "landcash",
+    "landclose",
+    "landsale"
+   ]
+  },
+  "build/map": {
+   "tab": "Build",
+   "page": "Map",
+   "icon": "fold",
+   "features_in_order": [
+    "records",
+    "bizfam",
+    "coopord"
+   ]
+  },
+  "home/family": {
+   "tab": "Home",
+   "page": "Family",
+   "icon": "heart",
+   "features_in_order": [
+    "evenings",
+    "dog",
+    "sibling",
+    "vacation",
+    "club",
+    "parks",
+    "goal",
+    "porch",
+    "retire",
+    "custom"
+   ]
+  },
+  "home/budget": {
+   "tab": "Home",
+   "page": "Budget",
+   "icon": "bill",
+   "features_in_order": [
+    "mlimit",
+    "mplan",
+    "mstart",
+    "mprice",
+    "mlast",
+    "rprod"
+   ]
+  },
+  "home/jobs": {
+   "tab": "Home",
+   "page": "Jobs",
+   "icon": "doc",
+   "features_in_order": [
+    "j_riley",
+    "j_kitchen",
+    "go_budget",
+    "go_land"
+   ]
+  },
+  "home/loan": {
+   "tab": "Home",
+   "page": "Loan",
+   "icon": "bank",
+   "features_in_order": [
+    "extra"
+   ]
+  },
+  "home/saves": {
+   "tab": "Home",
+   "page": "Settings",
+   "icon": "gear",
+   "features_in_order": [
+    "s0",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ]
+  }
+ }
+}

@@ -1,0 +1,841 @@
+{
+ "about": "Where each item in the old menus moved to.",
+ "old_to_new": {
+  "Farm menu": [
+   {
+    "old": "Family health",
+    "page": "home/family"
+   },
+   {
+    "old": "Land",
+    "page": "build/land"
+   },
+   {
+    "old": "Equipment",
+    "page": "crew/machines"
+   },
+   {
+    "old": "Farm manager",
+    "page": "crew/manager"
+   },
+   {
+    "old": "Income",
+    "page": "home/budget"
+   },
+   {
+    "old": "Bills",
+    "page": "home/budget"
+   },
+   {
+    "old": "My farms",
+    "page": "home/saves",
+    "feature": "s1"
+   },
+   {
+    "old": "Sound",
+    "page": "home/saves"
+   },
+   {
+    "old": "Settings",
+    "page": "home/saves"
+   },
+   {
+    "old": "Save",
+    "page": "home/saves",
+    "feature": "s0"
+   },
+   {
+    "old": "Paused while the menu is open",
+    "page": "farm",
+    "feature": "menu"
+   }
+  ],
+  "On the farm": [
+   {
+    "old": "Speed 1× 5× 15× 90×",
+    "page": "farm",
+    "view": "speed picker open"
+   },
+   {
+    "old": "Cash",
+    "page": "home/budget"
+   },
+   {
+    "old": "Net per month",
+    "page": "home/budget"
+   },
+   {
+    "old": "Weather",
+    "page": "grow/care"
+   },
+   {
+    "old": "Current job, progress and Next",
+    "page": "farm"
+   },
+   {
+    "old": "Daily briefing",
+    "page": "farm",
+    "feature": "brief"
+   },
+   {
+    "old": "Idle and Full badges",
+    "page": "farm"
+   },
+   {
+    "old": "Fit and zoom",
+    "page": "farm",
+    "view": "zoomed in"
+   },
+   {
+    "old": "Edit farm layout",
+    "page": "farm",
+    "view": "move buildings mode"
+   },
+   {
+    "old": "Inside the prep shed",
+    "page": "farm",
+    "feature": "b_shed"
+   },
+   {
+    "old": "Goods: use soon warning",
+    "page": "grow/supplies",
+    "feature": "fresh"
+   },
+   {
+    "old": "Supplies",
+    "page": "grow/supplies"
+   }
+  ],
+  "Beds": [
+   {
+    "old": "Harvest calendar",
+    "page": "grow/beds"
+   },
+   {
+    "old": "Harvest plan",
+    "page": "grow/beds",
+    "feature": "plan"
+   },
+   {
+    "old": "Harvest",
+    "page": "grow/beds"
+   },
+   {
+    "old": "Choose next crop",
+    "page": "grow/beds",
+    "feature": "nextcrop"
+   },
+   {
+    "old": "Three Sisters trial",
+    "page": "grow/beds",
+    "feature": "sisters"
+   },
+   {
+    "old": "Seed and compost",
+    "page": "grow/beds",
+    "feature": "seedcomp"
+   },
+   {
+    "old": "Drip irrigation",
+    "page": "grow/beds",
+    "feature": "drip"
+   },
+   {
+    "old": "Bed upgrade",
+    "page": "grow/beds",
+    "feature": "bedup"
+   },
+   {
+    "old": "Compare now or next harvest",
+    "page": "grow/beds",
+    "feature": "bedcmp"
+   },
+   {
+    "old": "More beds",
+    "page": "grow/beds",
+    "feature": "bed3"
+   }
+  ],
+  "Care": [
+   {
+    "old": "Today: weather and site checks",
+    "page": "grow/care"
+   },
+   {
+    "old": "Shade cloth",
+    "page": "grow/care",
+    "feature": "shade"
+   },
+   {
+    "old": "Drainage",
+    "page": "grow/care",
+    "feature": "drainage"
+   },
+   {
+    "old": "Windbreak",
+    "page": "grow/care",
+    "feature": "windb"
+   },
+   {
+    "old": "Water the roots",
+    "page": "grow/care",
+    "feature": "roots"
+   },
+   {
+    "old": "Why?",
+    "page": "grow/care",
+    "feature": "why"
+   },
+   {
+    "old": "Rotation plan",
+    "page": "grow/care",
+    "feature": "rot8"
+   },
+   {
+    "old": "Compost and soil",
+    "page": "grow/care",
+    "feature": "csoil"
+   },
+   {
+    "old": "Specialists",
+    "page": "grow/care",
+    "feature": "cspec"
+   },
+   {
+    "old": "Care records",
+    "page": "grow/care",
+    "feature": "crec"
+   }
+  ],
+  "Animals": [
+   {
+    "old": "Buy chicks",
+    "page": "grow/animals",
+    "feature": "chick1"
+   },
+   {
+    "old": "Buy three young",
+    "page": "grow/animals",
+    "feature": "chick3"
+   },
+   {
+    "old": "Rooster",
+    "page": "grow/animals",
+    "feature": "rooster"
+   },
+   {
+    "old": "Feed and bedding",
+    "page": "grow/animals",
+    "feature": "feedbed"
+   },
+   {
+    "old": "Feeder and drinker",
+    "page": "grow/animals",
+    "feature": "feeder"
+   },
+   {
+    "old": "Shelter earnings and payback",
+    "page": "grow/animals",
+    "feature": "coopearn"
+   },
+   {
+    "old": "Prices and sources",
+    "page": "grow/animals",
+    "feature": "aprices"
+   },
+   {
+    "old": "Livestock team",
+    "page": "grow/animals",
+    "feature": "ateam"
+   },
+   {
+    "old": "Coop upgrade",
+    "page": "grow/animals",
+    "feature": "coopup"
+   },
+   {
+    "old": "Coop: compare now or later",
+    "page": "grow/animals",
+    "feature": "coopcmp"
+   },
+   {
+    "old": "Nursery",
+    "page": "grow/animals",
+    "feature": "b_nursery"
+   },
+   {
+    "old": "Nursery upgrade",
+    "page": "grow/animals",
+    "feature": "nurseup"
+   },
+   {
+    "old": "Second coop",
+    "page": "grow/animals",
+    "feature": "coop2"
+   }
+  ],
+  "Supplies": [
+   {
+    "old": "Seed shed",
+    "page": "grow/supplies",
+    "feature": "seedshed"
+   },
+   {
+    "old": "Feed shed",
+    "page": "grow/supplies",
+    "feature": "feedshed"
+   },
+   {
+    "old": "Prep storage",
+    "page": "grow/supplies",
+    "feature": "prepst"
+   },
+   {
+    "old": "Compost bins",
+    "page": "grow/supplies",
+    "feature": "compostup"
+   },
+   {
+    "old": "Use surplus produce",
+    "page": "grow/supplies",
+    "feature": "surplus"
+   },
+   {
+    "old": "Spoilage and missed sales",
+    "page": "grow/supplies",
+    "feature": "spoil"
+   }
+  ],
+  "Packing": [
+   {
+    "old": "Intake",
+    "page": "sell/packing",
+    "feature": "st1"
+   },
+   {
+    "old": "Preparation",
+    "page": "sell/packing",
+    "feature": "st2"
+   },
+   {
+    "old": "Packing",
+    "page": "sell/packing",
+    "feature": "st3"
+   },
+   {
+    "old": "Sales bench",
+    "page": "sell/packing",
+    "feature": "st4"
+   },
+   {
+    "old": "Automation",
+    "page": "sell/packing",
+    "feature": "auto"
+   },
+   {
+    "old": "Product tools",
+    "page": "crew/tools"
+   },
+   {
+    "old": "Packed stock",
+    "page": "sell/packing",
+    "feature": "rack"
+   },
+   {
+    "old": "Prep supplies and packaging",
+    "page": "sell/packing",
+    "feature": "psup"
+   }
+  ],
+  "Sales": [
+   {
+    "old": "Demand by product",
+    "page": "sell/demand"
+   },
+   {
+    "old": "Waiting now, on shelf, short by",
+    "page": "sell/demand",
+    "feature": "p_bean"
+   },
+   {
+    "old": "Farm stand prices",
+    "page": "sell/demand",
+    "feature": "prices"
+   },
+   {
+    "old": "Regional prices",
+    "page": "sell/demand",
+    "feature": "prices"
+   },
+   {
+    "old": "Price trends",
+    "page": "sell/demand",
+    "feature": "p_corn"
+   },
+   {
+    "old": "Community offers",
+    "page": "sell/demand",
+    "feature": "offers"
+   },
+   {
+    "old": "Clearance",
+    "page": "sell/demand",
+    "feature": "clear"
+   },
+   {
+    "old": "Kitchen orders",
+    "page": "sell/demand",
+    "feature": "kitchen"
+   },
+   {
+    "old": "Discounts and waste",
+    "page": "sell/demand",
+    "feature": "waste"
+   },
+   {
+    "old": "Sales priority",
+    "page": "sell/demand",
+    "feature": "prio"
+   },
+   {
+    "old": "Checkout delays",
+    "page": "sell/demand",
+    "feature": "delays"
+   },
+   {
+    "old": "Packing progress",
+    "page": "sell/packing"
+   },
+   {
+    "old": "Buyers",
+    "page": "sell/buyers"
+   },
+   {
+    "old": "Live auction",
+    "page": "sell/buyers",
+    "feature": "by7"
+   },
+   {
+    "old": "Contracts",
+    "page": "sell/buyers",
+    "view": "Regular orders chosen"
+   },
+   {
+    "old": "Farm boxes",
+    "page": "sell/buyers",
+    "feature": "boxes"
+   },
+   {
+    "old": "Compare buyers",
+    "page": "sell/buyers",
+    "feature": "buycmp"
+   },
+   {
+    "old": "Vending",
+    "page": "sell/places",
+    "feature": "vendb"
+   },
+   {
+    "old": "Vending stock",
+    "page": "sell/places",
+    "feature": "vstock"
+   },
+   {
+    "old": "Farmers market",
+    "page": "sell/places",
+    "feature": "market"
+   },
+   {
+    "old": "Off-site store",
+    "page": "sell/places",
+    "feature": "shopoff"
+   },
+   {
+    "old": "Trucks",
+    "page": "sell/places",
+    "feature": "truck1"
+   },
+   {
+    "old": "Income by outlet",
+    "page": "sell/results",
+    "feature": "rplace"
+   },
+   {
+    "old": "Profit by product",
+    "page": "sell/results",
+    "feature": "rprod"
+   },
+   {
+    "old": "Order history",
+    "page": "sell/results",
+    "feature": "rorders"
+   },
+   {
+    "old": "Recent activity",
+    "page": "sell/results",
+    "feature": "ractiv"
+   },
+   {
+    "old": "Out of stock",
+    "page": "sell/results",
+    "feature": "missed"
+   },
+   {
+    "old": "Watch storage",
+    "page": "sell/packing",
+    "feature": "watch"
+   },
+   {
+    "old": "Visit the stand",
+    "page": "farm",
+    "feature": "b_stand"
+   }
+  ],
+  "Crew": [
+   {
+    "old": "Departments",
+    "page": "crew/people"
+   },
+   {
+    "old": "Worker: preferred task",
+    "page": "crew/people",
+    "feature": "pref"
+   },
+   {
+    "old": "Worker: promote",
+    "page": "crew/people",
+    "feature": "promo"
+   },
+   {
+    "old": "Worker: trust and support",
+    "page": "crew/people",
+    "feature": "w_ivy"
+   },
+   {
+    "old": "Worker: train with farmer",
+    "page": "crew/people",
+    "feature": "train"
+   },
+   {
+    "old": "Worker: raise",
+    "page": "crew/people",
+    "feature": "raise"
+   },
+   {
+    "old": "Worker: specialty courses",
+    "page": "crew/people",
+    "feature": "spec1"
+   },
+   {
+    "old": "Worker: move",
+    "page": "crew/people",
+    "feature": "mvteam"
+   },
+   {
+    "old": "Worker: lay off",
+    "page": "crew/people",
+    "feature": "layoff"
+   },
+   {
+    "old": "Area leadership",
+    "page": "crew/people",
+    "feature": "lead"
+   },
+   {
+    "old": "Hire by department",
+    "page": "crew/hiring"
+   },
+   {
+    "old": "Hiring advice",
+    "page": "crew/hiring",
+    "feature": "hadvice"
+   },
+   {
+    "old": "Compare staffing",
+    "page": "crew/hiring",
+    "feature": "hcmp"
+   },
+   {
+    "old": "Hiring reviews",
+    "page": "crew/hiring",
+    "feature": "hrev"
+   },
+   {
+    "old": "Manager: crop plans and sales priorities",
+    "page": "crew/manager",
+    "feature": "mgr"
+   },
+   {
+    "old": "Construction helpers",
+    "page": "crew/hiring",
+    "feature": "helpers"
+   },
+   {
+    "old": "Machines",
+    "page": "crew/machines"
+   },
+   {
+    "old": "Sorting conveyor",
+    "page": "crew/machines",
+    "feature": "conveyor"
+   },
+   {
+    "old": "Prep line",
+    "page": "crew/machines",
+    "feature": "prepline"
+   },
+   {
+    "old": "Packing line",
+    "page": "crew/machines",
+    "feature": "packline"
+   },
+   {
+    "old": "Bean, corn and egg tools",
+    "page": "crew/tools"
+   },
+   {
+    "old": "Carts",
+    "page": "crew/tools"
+   }
+  ],
+  "Build and land": [
+   {
+    "old": "Catalog",
+    "page": "build/shop"
+   },
+   {
+    "old": "Projects in progress",
+    "page": "build/shop",
+    "feature": "inprog"
+   },
+   {
+    "old": "Farm pond",
+    "page": "build/shop",
+    "feature": "pond"
+   },
+   {
+    "old": "Prep shed upgrade",
+    "page": "build/shop",
+    "feature": "prepup"
+   },
+   {
+    "old": "Upkeep: buildings",
+    "page": "build/upkeep"
+   },
+   {
+    "old": "Upkeep: equipment",
+    "page": "build/upkeep",
+    "view": "Equipment chosen"
+   },
+   {
+    "old": "Move a building",
+    "page": "farm",
+    "view": "move buildings mode"
+   },
+   {
+    "old": "Move to 5 acres",
+    "page": "build/land"
+   },
+   {
+    "old": "Down payment",
+    "page": "build/land"
+   },
+   {
+    "old": "Moving sale",
+    "page": "build/land",
+    "feature": "landsale"
+   },
+   {
+    "old": "Monthly budget check",
+    "page": "build/land",
+    "feature": "landbud"
+   },
+   {
+    "old": "Cash through two harvests",
+    "page": "build/land",
+    "feature": "landcash"
+   },
+   {
+    "old": "Closing details",
+    "page": "build/land",
+    "feature": "landclose"
+   },
+   {
+    "old": "New at 5 acres",
+    "page": "build/land",
+    "feature": "landnew"
+   },
+   {
+    "old": "Compare upgrades before moving",
+    "page": "build/land",
+    "feature": "landcmp"
+   },
+   {
+    "old": "Design the next farm",
+    "page": "build/land",
+    "feature": "landdes"
+   },
+   {
+    "old": "Region map",
+    "page": "build/map"
+   },
+   {
+    "old": "Farm records",
+    "page": "build/map",
+    "feature": "records"
+   },
+   {
+    "old": "Family business",
+    "page": "build/map",
+    "feature": "bizfam"
+   },
+   {
+    "old": "Co-op orders",
+    "page": "sell/buyers",
+    "feature": "coopord"
+   }
+  ],
+  "Home": [
+   {
+    "old": "Family goal",
+    "page": "home/family",
+    "feature": "goal"
+   },
+   {
+    "old": "Family evenings",
+    "page": "home/family",
+    "feature": "evenings"
+   },
+   {
+    "old": "Dog",
+    "page": "home/family",
+    "feature": "dog"
+   },
+   {
+    "old": "Sibling",
+    "page": "home/family",
+    "feature": "sibling"
+   },
+   {
+    "old": "Vacation",
+    "page": "home/family",
+    "feature": "vacation"
+   },
+   {
+    "old": "Family porch",
+    "page": "home/family",
+    "feature": "porch"
+   },
+   {
+    "old": "Garden club",
+    "page": "home/family",
+    "feature": "club"
+   },
+   {
+    "old": "National parks",
+    "page": "home/family",
+    "feature": "parks"
+   },
+   {
+    "old": "Retirement fund",
+    "page": "home/family",
+    "feature": "retire"
+   },
+   {
+    "old": "Customize homestead",
+    "page": "home/family",
+    "feature": "custom"
+   },
+   {
+    "old": "Budget: 30 days",
+    "page": "home/budget"
+   },
+   {
+    "old": "Budget: 6 months",
+    "page": "home/budget",
+    "view": "6 months chosen"
+   },
+   {
+    "old": "Budget: expansion",
+    "page": "home/budget",
+    "view": "Bigger plan chosen"
+   },
+   {
+    "old": "Room to spend",
+    "page": "home/budget"
+   },
+   {
+    "old": "Price scenarios",
+    "page": "home/budget",
+    "feature": "mprice"
+   },
+   {
+    "old": "Last month’s change",
+    "page": "home/budget",
+    "feature": "mlast"
+   },
+   {
+    "old": "Current limit",
+    "page": "home/budget",
+    "feature": "mlimit"
+   },
+   {
+    "old": "Compare start dates",
+    "page": "home/budget",
+    "feature": "mstart"
+   },
+   {
+    "old": "Your job",
+    "page": "home/jobs"
+   },
+   {
+    "old": "Alex and Riley",
+    "page": "home/jobs"
+   },
+   {
+    "old": "Alex’s kitchen",
+    "page": "home/jobs",
+    "feature": "j_kitchen"
+   },
+   {
+    "old": "Mortgage and PMI",
+    "page": "home/loan"
+   },
+   {
+    "old": "Extra principal",
+    "page": "home/loan",
+    "feature": "extra"
+   },
+   {
+    "old": "Backup, restore and import",
+    "page": "home/saves",
+    "feature": "s2"
+   },
+   {
+    "old": "New farm",
+    "page": "home/saves",
+    "feature": "s4"
+   },
+   {
+    "old": "Graphics and battery",
+    "page": "home/saves",
+    "feature": "s6"
+   },
+   {
+    "old": "Updates",
+    "page": "home/saves",
+    "feature": "s7"
+   },
+   {
+    "old": "Feedback",
+    "page": "home/saves",
+    "feature": "s8"
+   },
+   {
+    "old": "Offline help",
+    "page": "home/saves",
+    "feature": "s9"
+   }
+  ]
+ }
+}
