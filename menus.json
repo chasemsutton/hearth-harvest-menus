@@ -1,0 +1,3345 @@
+{
+ "about": "Every menu, page and feature in the mockup. Text is final wording. Numbers are sample values from one real farm.",
+ "speeds": [
+  1,
+  5,
+  15,
+  90
+ ],
+ "tabs": [
+  "Farm",
+  "Grow",
+  "Sell",
+  "Crew",
+  "Build",
+  "Home"
+ ],
+ "jobs": [
+  {
+   "title": "Pick beans",
+   "detail": "Bed 1, 562 lb",
+   "picture": "bed",
+   "button": "Harvest",
+   "opens": "b_bed1"
+  },
+  {
+   "title": "Pick beans",
+   "detail": "Bed 2, 562 lb",
+   "picture": "bed",
+   "button": "Harvest",
+   "opens": "b_bed2"
+  },
+  {
+   "title": "Drop off beans",
+   "detail": "300 lb in your cart",
+   "picture": "inside",
+   "button": "Drop off",
+   "opens": "b_shed"
+  },
+  {
+   "title": "Family is worn out",
+   "detail": "29% health",
+   "picture": "house",
+   "button": "Help",
+   "opens": "home/family"
+  },
+  {
+   "title": "Coop is empty",
+   "detail": "Room for 3 birds",
+   "picture": "coop",
+   "button": "Add birds",
+   "opens": "grow/animals/b_coop"
+  }
+ ],
+ "pages": {
+  "grow/beds": {
+   "tab": "Grow",
+   "page": "Beds",
+   "icon": "grow",
+   "features_in_order": [
+    "plan",
+    "b_bed1",
+    "b_bed2",
+    "sisters",
+    "seedcomp",
+    "drip",
+    "bedup",
+    "bedcmp",
+    "rot8",
+    "bed3"
+   ]
+  },
+  "grow/animals": {
+   "tab": "Grow",
+   "page": "Animals",
+   "icon": "hen",
+   "features_in_order": [
+    "chick1",
+    "chick3",
+    "rooster",
+    "feedbed",
+    "feeder",
+    "acare",
+    "coopearn",
+    "aprices",
+    "ateam",
+    "coopup",
+    "coopcmp",
+    "mvcoop",
+    "b_nursery",
+    "coop2"
+   ]
+  },
+  "grow/care": {
+   "tab": "Grow",
+   "page": "Care",
+   "icon": "sun",
+   "features_in_order": [
+    "shade",
+    "drainage",
+    "windb",
+    "roots",
+    "why",
+    "rot8",
+    "csoil",
+    "cspec",
+    "crec"
+   ]
+  },
+  "grow/supplies": {
+   "tab": "Grow",
+   "page": "Supplies",
+   "icon": "sack",
+   "features_in_order": [
+    "surplus",
+    "seedshed",
+    "feedshed",
+    "prepst",
+    "compostup",
+    "spoil",
+    "clear",
+    "seedcomp"
+   ]
+  },
+  "sell/demand": {
+   "tab": "Sell",
+   "page": "Demand",
+   "icon": "stall",
+   "features_in_order": [
+    "p_bean",
+    "p_corn",
+    "p_egg",
+    "prices",
+    "prio",
+    "missed",
+    "clear",
+    "offers",
+    "delays",
+    "fresh",
+    "vstock",
+    "kitchen"
+   ]
+  },
+  "sell/packing": {
+   "tab": "Sell",
+   "page": "Packing",
+   "icon": "sink",
+   "features_in_order": [
+    "st1",
+    "st2",
+    "st3",
+    "st4",
+    "rack",
+    "auto",
+    "ptools",
+    "psup",
+    "prepst",
+    "fresh",
+    "watch",
+    "visit",
+    "mvrack"
+   ]
+  },
+  "sell/buyers": {
+   "tab": "Sell",
+   "page": "Buyers",
+   "icon": "team",
+   "features_in_order": [
+    "by0",
+    "by1",
+    "by2",
+    "by3",
+    "by4",
+    "by5",
+    "by6",
+    "by7",
+    "boxes",
+    "coopord",
+    "buycmp"
+   ]
+  },
+  "sell/places": {
+   "tab": "Sell",
+   "page": "Places",
+   "icon": "truck",
+   "features_in_order": [
+    "b_stand",
+    "vendb",
+    "vendc",
+    "vende",
+    "market",
+    "shopoff",
+    "truck1",
+    "truck2",
+    "vstock"
+   ]
+  },
+  "sell/results": {
+   "tab": "Sell",
+   "page": "Results",
+   "icon": "chart",
+   "features_in_order": [
+    "missed",
+    "spoil",
+    "rplace",
+    "rprod",
+    "rorders",
+    "ractiv",
+    "buycmp",
+    "waste"
+   ]
+  },
+  "crew/people": {
+   "tab": "Crew",
+   "page": "People",
+   "icon": "crew",
+   "features_in_order": [
+    "w_ivy",
+    "w_leo",
+    "w_june"
+   ]
+  },
+  "crew/hiring": {
+   "tab": "Crew",
+   "page": "Hiring",
+   "icon": "plus",
+   "features_in_order": [
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "hadvice",
+    "hcmp",
+    "hrev",
+    "helpers"
+   ]
+  },
+  "crew/machines": {
+   "tab": "Crew",
+   "page": "Machines",
+   "icon": "gear",
+   "features_in_order": [
+    "drip",
+    "feeder",
+    "conveyor",
+    "prepline",
+    "packline",
+    "vending"
+   ]
+  },
+  "crew/tools": {
+   "tab": "Crew",
+   "page": "Tools",
+   "icon": "tray",
+   "features_in_order": [
+    "t1",
+    "t2",
+    "t3",
+    "c1",
+    "c2",
+    "c3"
+   ]
+  },
+  "crew/manager": {
+   "tab": "Crew",
+   "page": "Manager",
+   "icon": "list",
+   "features_in_order": [
+    "mgr",
+    "m1",
+    "m2",
+    "m3",
+    "kitchen"
+   ]
+  },
+  "build/shop": {
+   "tab": "Build",
+   "page": "Build",
+   "icon": "shop",
+   "features_in_order": [
+    "inprog",
+    "go_layout",
+    "bedup",
+    "nurseup",
+    "coopup",
+    "compostup",
+    "seedshed",
+    "feedshed",
+    "prepst",
+    "vending",
+    "drip",
+    "bed3",
+    "coop2",
+    "prepup",
+    "pond",
+    "truck1",
+    "helpers"
+   ]
+  },
+  "build/upkeep": {
+   "tab": "Build",
+   "page": "Repairs",
+   "icon": "wrench",
+   "features_in_order": [
+    "go_layout"
+   ]
+  },
+  "build/land": {
+   "tab": "Build",
+   "page": "Land",
+   "icon": "farm",
+   "features_in_order": [
+    "landbud",
+    "landnew",
+    "landcmp",
+    "landdes",
+    "landcash",
+    "landclose",
+    "landsale"
+   ]
+  },
+  "build/map": {
+   "tab": "Build",
+   "page": "Map",
+   "icon": "fold",
+   "features_in_order": [
+    "records",
+    "bizfam",
+    "coopord"
+   ]
+  },
+  "home/family": {
+   "tab": "Home",
+   "page": "Family",
+   "icon": "heart",
+   "features_in_order": [
+    "evenings",
+    "dog",
+    "sibling",
+    "vacation",
+    "club",
+    "parks",
+    "goal",
+    "porch",
+    "retire",
+    "custom"
+   ]
+  },
+  "home/budget": {
+   "tab": "Home",
+   "page": "Budget",
+   "icon": "bill",
+   "features_in_order": [
+    "mlimit",
+    "mplan",
+    "mstart",
+    "mprice",
+    "mlast",
+    "rprod"
+   ]
+  },
+  "home/jobs": {
+   "tab": "Home",
+   "page": "Jobs",
+   "icon": "doc",
+   "features_in_order": [
+    "j_riley",
+    "j_kitchen",
+    "go_budget",
+    "go_land"
+   ]
+  },
+  "home/loan": {
+   "tab": "Home",
+   "page": "Loan",
+   "icon": "bank",
+   "features_in_order": [
+    "extra"
+   ]
+  },
+  "home/saves": {
+   "tab": "Home",
+   "page": "Settings",
+   "icon": "gear",
+   "features_in_order": [
+    "s0",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ]
+  }
+ },
+ "features": {
+  "brief": {
+   "name": "Daily briefing",
+   "icon": "bulb",
+   "text": "Three tips for today, most useful first."
+  },
+  "b_bed1": {
+   "name": "Bed 1",
+   "icon": "bean",
+   "text": "Beans, ripe now. Ivy can’t pick until level 2, so this one’s yours.",
+   "picture": "bed",
+   "facts": [
+    {
+     "label": "Left to pick",
+     "value": "562 lb"
+    },
+    {
+     "label": "Level",
+     "value": "2"
+    },
+    {
+     "label": "Size",
+     "value": "2,904 ft²"
+    },
+    {
+     "label": "At the stand",
+     "value": "$2.72/lb"
+    },
+    {
+     "label": "Bulk price",
+     "value": "$0.37/lb"
+    },
+    {
+     "label": "Soil",
+     "value": "100"
+    },
+    {
+     "label": "Water",
+     "value": "90"
+    }
+   ],
+   "button": "Harvest 562 lb",
+   "tiles": [
+    "nextcrop",
+    "care1",
+    "seedcomp",
+    "drip",
+    "bedup",
+    "bedcmp"
+   ]
+  },
+  "b_bed2": {
+   "name": "Bed 2",
+   "icon": "bean",
+   "text": "Beans, ripe now.",
+   "picture": "bed",
+   "facts": [
+    {
+     "label": "Left to pick",
+     "value": "562 lb"
+    },
+    {
+     "label": "Level",
+     "value": "2"
+    },
+    {
+     "label": "Size",
+     "value": "2,904 ft²"
+    },
+    {
+     "label": "At the stand",
+     "value": "$2.72/lb"
+    },
+    {
+     "label": "Bulk price",
+     "value": "$0.37/lb"
+    },
+    {
+     "label": "Soil",
+     "value": "100"
+    },
+    {
+     "label": "Water",
+     "value": "90"
+    }
+   ],
+   "button": "Harvest 562 lb",
+   "tiles": [
+    "nextcrop",
+    "care1",
+    "seedcomp",
+    "drip",
+    "bedup",
+    "bedcmp"
+   ]
+  },
+  "b_house": {
+   "name": "Home",
+   "icon": "farm",
+   "text": "Family health is 29%. Money, jobs and your loan live here too.",
+   "picture": "house",
+   "tiles": [
+    "evenings",
+    "dog",
+    "vacation",
+    "custom",
+    "go_budget",
+    "go_jobs",
+    "go_loan",
+    "go_saves",
+    "go_family"
+   ]
+  },
+  "b_shed": {
+   "name": "Prep shed",
+   "icon": "box",
+   "text": "Food is brought in, washed and packed here.",
+   "picture": "inside",
+   "tiles": [
+    "go_pack",
+    "prepst",
+    "auto",
+    "prepup",
+    "mvshed",
+    "go_upkeep"
+   ]
+  },
+  "b_stand": {
+   "name": "Farm stand",
+   "icon": "stall",
+   "text": "People want 21 lb of beans, 39 lb of corn and 2 dozen eggs. The shelf is empty.",
+   "picture": "stand",
+   "tiles": [
+    "go_demand",
+    "prices",
+    "clear",
+    "offers",
+    "rack",
+    "mvshed"
+   ]
+  },
+  "b_rack": {
+   "name": "Storage rack",
+   "icon": "box",
+   "text": "Packed food waits here for the stand, machines and trucks.",
+   "picture": "rack",
+   "tiles": [
+    "rack",
+    "watch",
+    "fresh",
+    "clear",
+    "mvrack",
+    "go_upkeep"
+   ]
+  },
+  "b_compost": {
+   "name": "Compost",
+   "icon": "bin",
+   "text": "Scraps turn into compost for your beds.",
+   "picture": "compost",
+   "facts": [
+    {
+     "label": "Scraps waiting",
+     "value": "30 of 30"
+    },
+    {
+     "label": "Ready to use",
+     "value": "0"
+    }
+   ],
+   "tiles": [
+    "compostup",
+    "surplus",
+    "seedcomp"
+   ]
+  },
+  "b_coop": {
+   "name": "Chicken coop",
+   "icon": "hen",
+   "text": "Empty. Room for 3 birds.",
+   "picture": "coop",
+   "facts": [
+    {
+     "label": "Birds",
+     "value": "0 of 3"
+    },
+    {
+     "label": "Grown in",
+     "value": "168 days"
+    },
+    {
+     "label": "Eggs",
+     "value": "6 a week"
+    },
+    {
+     "label": "Meat",
+     "value": "3 lb each"
+    }
+   ],
+   "button": "Buy a chick · $2.50",
+   "tiles": [
+    "chick3",
+    "rooster",
+    "feedbed",
+    "feeder",
+    "coopearn",
+    "aprices",
+    "ateam",
+    "acare",
+    "coopup",
+    "coopcmp",
+    "mvcoop"
+   ]
+  },
+  "b_nursery": {
+   "name": "Nursery",
+   "icon": "chick",
+   "text": "Hatch and raise your own chicks.",
+   "picture": "nursery",
+   "facts": [
+    {
+     "label": "Young birds",
+     "value": "0 of 3"
+    },
+    {
+     "label": "Level",
+     "value": "1"
+    }
+   ],
+   "tiles": [
+    "nurseup",
+    "rooster",
+    "mvnurse"
+   ]
+  },
+  "b_sign": {
+   "name": "Family Farm",
+   "icon": "pin",
+   "text": "1 acre in the Corn Belt.",
+   "tiles": [
+    "go_land",
+    "go_map",
+    "records",
+    "go_layout"
+   ]
+  },
+  "go_pack": {
+   "name": "Packing line",
+   "icon": "sink",
+   "goes_to": "sell/packing"
+  },
+  "go_demand": {
+   "name": "What people want",
+   "icon": "stall",
+   "goes_to": "sell/demand"
+  },
+  "go_upkeep": {
+   "name": "Repairs",
+   "icon": "wrench",
+   "goes_to": "build/upkeep"
+  },
+  "go_land": {
+   "name": "Bigger farm",
+   "icon": "farm",
+   "goes_to": "build/land"
+  },
+  "go_map": {
+   "name": "Region map",
+   "icon": "fold",
+   "goes_to": "build/map"
+  },
+  "go_budget": {
+   "name": "Budget",
+   "icon": "bill",
+   "goes_to": "home/budget"
+  },
+  "go_jobs": {
+   "name": "Day jobs",
+   "icon": "doc",
+   "goes_to": "home/jobs"
+  },
+  "go_loan": {
+   "name": "Loan",
+   "icon": "bank",
+   "goes_to": "home/loan"
+  },
+  "go_saves": {
+   "name": "Settings",
+   "icon": "gear",
+   "goes_to": "home/saves"
+  },
+  "go_family": {
+   "name": "Family",
+   "icon": "heart",
+   "goes_to": "home/family"
+  },
+  "go_hire": {
+   "name": "Hire help",
+   "icon": "crew",
+   "goes_to": "crew/hiring"
+  },
+  "go_build": {
+   "name": "Build",
+   "icon": "shop",
+   "goes_to": "build/shop"
+  },
+  "go_layout": {
+   "name": "Move buildings",
+   "icon": "layout",
+   "opens_move_mode": true
+  },
+  "plan": {
+   "name": "Harvest plan",
+   "icon": "cal",
+   "text": "Both beds ripen on the same day, so the crew is swamped once and idle the rest. Plant the second bed later to spread it out.",
+   "button": "Plant Bed 2 later"
+  },
+  "nextcrop": {
+   "name": "Next crop",
+   "icon": "grow",
+   "text": "Picked now, planted after this harvest. Seeds aren’t bought yet.",
+   "subtitle": "Beans"
+  },
+  "sisters": {
+   "name": "Three Sisters",
+   "icon": "sis",
+   "text": "Corn, beans and squash grown together in one bed.",
+   "subtitle": "Field trial",
+   "button": "Start the trial"
+  },
+  "care1": {
+   "name": "Care",
+   "icon": "drop",
+   "goes_to": "grow/care"
+  },
+  "seedcomp": {
+   "name": "Seed & compost",
+   "icon": "sack",
+   "text": "Choose the seed and how much compost goes in at planting.",
+   "facts": [
+    {
+     "label": "Compost ready",
+     "value": "0"
+    }
+   ],
+   "tiles": [
+    "seedshed",
+    "compostup"
+   ]
+  },
+  "drip": {
+   "name": "Drip watering",
+   "icon": "pipe",
+   "text": "Waters one bed by itself. A neighbor is selling a used set for $55.",
+   "short": "Waters one bed by itself.",
+   "subtitle": "$100",
+   "button": "Install · $100",
+   "tiles": [
+    "offers"
+   ]
+  },
+  "bedup": {
+   "name": "Level 3 bed",
+   "icon": "up",
+   "text": "A bigger harvest from the same bed. Takes 31 seconds to build.",
+   "subtitle": "$350",
+   "button": "Upgrade · $350",
+   "tiles": [
+    "bedcmp"
+   ]
+  },
+  "bedcmp": {
+   "name": "Now or later?",
+   "icon": "scale",
+   "text": "Compares upgrading today with waiting for the next harvest.",
+   "button": "Compare"
+  },
+  "bed3": {
+   "name": "Beds 3 and 4",
+   "icon": "grow",
+   "text": "One acre fits four beds. The last two open when you leave your day job.",
+   "needs": "Farm full time",
+   "tiles": [
+    "go_jobs"
+   ]
+  },
+  "chick1": {
+   "name": "One chick",
+   "icon": "chick",
+   "text": "Grown in 168 days.",
+   "subtitle": "$2.50",
+   "button": "Buy · $2.50"
+  },
+  "chick3": {
+   "name": "Three chicks",
+   "icon": "chick",
+   "text": "Fills the coop.",
+   "subtitle": "$7.50",
+   "button": "Buy · $7.50"
+  },
+  "rooster": {
+   "name": "Rooster",
+   "icon": "roost",
+   "text": "Lets you hatch your own chicks. Needs a nursery and a level 4 livestock helper.",
+   "subtitle": "$35",
+   "needs": "Nursery, level 4 help"
+  },
+  "feedbed": {
+   "name": "Feed & bedding",
+   "icon": "feed",
+   "text": "What your birds eat and sleep on, and how much you keep in stock.",
+   "tiles": [
+    "feedshed",
+    "feeder"
+   ]
+  },
+  "feeder": {
+   "name": "Auto feeder",
+   "icon": "feeder",
+   "text": "A feeder and drinker that fill themselves.",
+   "subtitle": "$250",
+   "button": "Install · $250"
+  },
+  "coopearn": {
+   "name": "Coop earnings",
+   "icon": "chart",
+   "text": "What the coop makes, and how long until it pays for itself.",
+   "facts": [
+    {
+     "label": "Birds now",
+     "value": "0"
+    }
+   ]
+  },
+  "aprices": {
+   "name": "Prices",
+   "icon": "tag",
+   "text": "Egg and meat prices, and where the numbers come from.",
+   "facts": [
+    {
+     "label": "Eggs",
+     "value": "$4.62 a dozen"
+    }
+   ]
+  },
+  "ateam": {
+   "name": "Livestock crew",
+   "icon": "team",
+   "text": "Nobody looks after animals yet.",
+   "subtitle": "Nobody yet",
+   "tiles": [
+    "go_hire"
+   ]
+  },
+  "acare": {
+   "name": "Animal care",
+   "icon": "heart",
+   "goes_to": "grow/care"
+  },
+  "coopup": {
+   "name": "Level 2 coop",
+   "icon": "up",
+   "text": "Room for more birds. Takes 49 seconds.",
+   "subtitle": "$1,350",
+   "button": "Upgrade · $1,350",
+   "tiles": [
+    "coopcmp"
+   ]
+  },
+  "coopcmp": {
+   "name": "Now or later?",
+   "icon": "scale",
+   "text": "Compares upgrading today with waiting.",
+   "button": "Compare"
+  },
+  "nurseup": {
+   "name": "Level 2 nursery",
+   "icon": "up",
+   "text": "Room for more chicks. Takes 29 seconds.",
+   "subtitle": "$300",
+   "button": "Upgrade · $300"
+  },
+  "coop2": {
+   "name": "Second coop",
+   "icon": "hen",
+   "text": "Opens when you leave your day job.",
+   "needs": "Farm full time",
+   "tiles": [
+    "go_jobs"
+   ]
+  },
+  "shade": {
+   "name": "Shade cloth",
+   "icon": "shade",
+   "text": "Keeps a bed cool on hot days. Takes 5 seconds.",
+   "subtitle": "$30",
+   "button": "Add · $30"
+  },
+  "drainage": {
+   "name": "Drainage",
+   "icon": "drain",
+   "text": "Keeps roots from drowning in heavy rain. Takes 5 seconds.",
+   "subtitle": "$35",
+   "button": "Improve · $35"
+  },
+  "windb": {
+   "name": "Windbreak",
+   "icon": "wind",
+   "text": "Shelters a bed from strong wind. Takes 5 seconds.",
+   "subtitle": "$28",
+   "button": "Install · $28"
+  },
+  "roots": {
+   "name": "Water the roots",
+   "icon": "drop",
+   "text": "A quick drink right at the roots.",
+   "subtitle": "$0.25",
+   "button": "Water · $0.25"
+  },
+  "why": {
+   "name": "Why?",
+   "icon": "help",
+   "text": "What the weather is doing to this bed, and what would help.",
+   "facts": [
+    {
+     "label": "Soil",
+     "value": "100 of 100"
+    },
+    {
+     "label": "Water",
+     "value": "90 of 100"
+    },
+    {
+     "label": "Grown before",
+     "value": "Beans"
+    }
+   ]
+  },
+  "rot8": {
+   "name": "Crop rotation",
+   "icon": "spin",
+   "text": "A new crop family gives the soil +12. The same one again costs 6 and makes disease more likely.",
+   "tiles": [
+    "nextcrop"
+   ]
+  },
+  "csoil": {
+   "name": "Compost & soil",
+   "icon": "soil",
+   "text": "Feed the soil between crops.",
+   "tiles": [
+    "seedcomp",
+    "compostup"
+   ]
+  },
+  "cspec": {
+   "name": "Let crew do it",
+   "icon": "team",
+   "text": "A level 4 specialist can take over care for crops or animals.",
+   "needs": "Level 4 helper",
+   "tiles": [
+    "cs1",
+    "cs2"
+   ]
+  },
+  "cs1": {
+   "name": "Crop care",
+   "icon": "grow",
+   "needs": "Level 4"
+  },
+  "cs2": {
+   "name": "Animal care",
+   "icon": "hen",
+   "needs": "Level 4"
+  },
+  "crec": {
+   "name": "Care spending",
+   "icon": "bill",
+   "text": "What you’ve spent on looking after beds and animals."
+  },
+  "seedshed": {
+   "name": "Seed shed",
+   "icon": "sack",
+   "text": "60 spaces. Bulk orders are 8% cheaper. Takes 28 seconds.",
+   "subtitle": "$250",
+   "button": "Build · $250"
+  },
+  "feedshed": {
+   "name": "Feed shed",
+   "icon": "feed",
+   "text": "60 spaces. Bulk orders are 8% cheaper. Takes 28 seconds.",
+   "subtitle": "$250",
+   "button": "Build · $250"
+  },
+  "prepst": {
+   "name": "Prep storage",
+   "icon": "box",
+   "text": "60 spaces for boxes and wash supplies. Bulk orders are 8% cheaper. Takes 28 seconds.",
+   "subtitle": "$250",
+   "button": "Build · $250"
+  },
+  "compostup": {
+   "name": "Compost bins",
+   "icon": "bin",
+   "text": "Holds 120. All 30 spaces are full of scraps right now. Takes 21 seconds.",
+   "subtitle": "$75",
+   "button": "Build · $75"
+  },
+  "fresh": {
+   "name": "Use soon",
+   "icon": "clock",
+   "text": "Everything close to spoiling, and where it is.",
+   "tiles": [
+    "surplus",
+    "clear"
+   ]
+  },
+  "surplus": {
+   "name": "Use up extras",
+   "icon": "bin",
+   "text": "Turn food you can’t sell into compost.",
+   "button": "Send to compost"
+  },
+  "spoil": {
+   "name": "What spoiled",
+   "icon": "rot",
+   "text": "Food and money lost to waiting.",
+   "facts": [
+    {
+     "label": "Missed sales",
+     "value": "$1,528.64",
+     "bad": true
+    },
+    {
+     "label": "Thrown out",
+     "value": "532",
+     "bad": true
+    },
+    {
+     "label": "Of that, beans",
+     "value": "562"
+    },
+    {
+     "label": "Saved for compost",
+     "value": "0"
+    },
+    {
+     "label": "Expired supplies",
+     "value": "$0"
+    }
+   ]
+  },
+  "prio": {
+   "name": "Who gets it first",
+   "icon": "scale",
+   "text": "When there isn’t enough to go round. Each product has its own setting.",
+   "subtitle": "Balanced",
+   "choices": [
+    "Balanced",
+    "Local first",
+    "Bulk first"
+   ]
+  },
+  "delays": {
+   "name": "Checkout waits",
+   "icon": "clock",
+   "text": "Sales lost this month because the checkout was busy.",
+   "subtitle": "0 lb",
+   "facts": [
+    {
+     "label": "Beans",
+     "value": "0 lb"
+    }
+   ],
+   "tiles": [
+    "vendb"
+   ]
+  },
+  "progress": {
+   "name": "Packing progress",
+   "icon": "sink",
+   "goes_to": "sell/packing"
+  },
+  "missed": {
+   "name": "Missed sales",
+   "icon": "rot",
+   "text": "People asked and the shelf was empty.",
+   "subtitle": "96 lb",
+   "facts": [
+    {
+     "label": "Out of stock",
+     "value": "96 lb",
+     "bad": true
+    },
+    {
+     "label": "Sold locally",
+     "value": "1,800 lb"
+    }
+   ]
+  },
+  "prices": {
+   "name": "Stand prices",
+   "icon": "tag",
+   "text": "Keep today’s prices, or follow the region’s prices for 3 months at a time.",
+   "subtitle": "Fixed",
+   "facts": [
+    {
+     "label": "Beans",
+     "value": "$2.72/lb"
+    },
+    {
+     "label": "Corn",
+     "value": "$1.33/lb"
+    },
+    {
+     "label": "Eggs",
+     "value": "$4.62/doz"
+    },
+    {
+     "label": "Beans in bulk",
+     "value": "$0.37/lb"
+    }
+   ],
+   "choices": [
+    "Fixed here",
+    "Follow the region"
+   ]
+  },
+  "clear": {
+   "name": "Clearance",
+   "icon": "tag",
+   "text": "Cuts the price as food gets old. Only at the stand, machines, market and store.",
+   "subtitle": "Off",
+   "button": "Turn on discounts",
+   "tiles": [
+    "kitchen",
+    "waste"
+   ]
+  },
+  "kitchen": {
+   "name": "Send to Alex’s kitchen",
+   "icon": "pot",
+   "text": "A manager can send food in its last 10% to Alex to cook.",
+   "needs": "Manager, Alex at home"
+  },
+  "waste": {
+   "name": "Discounts & waste",
+   "icon": "rot",
+   "text": "What clearance saved and what still got thrown out."
+  },
+  "offers": {
+   "name": "Neighbor offers",
+   "icon": "chat",
+   "text": "A neighbor is selling a used drip watering set for 55% of the shop price. One offer comes round every 10 trading days.",
+   "subtitle": "1 new",
+   "button": "Buy it · $55"
+  },
+  "vstock": {
+   "name": "Machine stock",
+   "icon": "vend",
+   "text": "What’s in each vending machine.",
+   "facts": [
+    {
+     "label": "Machines",
+     "value": "None yet"
+    }
+   ],
+   "tiles": [
+    "vendb"
+   ]
+  },
+  "st1": {
+   "name": "Bring in",
+   "icon": "pick",
+   "text": "Crates from the field are checked in and sorted.",
+   "facts": [
+    {
+     "label": "Carrying now",
+     "value": "300 lb"
+    }
+   ],
+   "button": "Drop off 300 lb",
+   "tiles": [
+    "conveyor",
+    "ptools"
+   ]
+  },
+  "st2": {
+   "name": "Wash",
+   "icon": "sink",
+   "text": "Washing costs $3 for every 100 lb.",
+   "button": "Wash",
+   "tiles": [
+    "prepline",
+    "ptools",
+    "psup"
+   ]
+  },
+  "st3": {
+   "name": "Pack",
+   "icon": "box",
+   "text": "Packing costs $9 for every 100 lb. Holds 200 of each product.",
+   "button": "Pack",
+   "tiles": [
+    "packline",
+    "ptools",
+    "psup"
+   ]
+  },
+  "st4": {
+   "name": "Shelf",
+   "icon": "stall",
+   "text": "Holds 500 of each product at the stand.",
+   "facts": [
+    {
+     "label": "Sold so far",
+     "value": "1,800 lb"
+    },
+    {
+     "label": "In the till",
+     "value": "$0"
+    }
+   ],
+   "button": "Sell 3 lb of beans",
+   "tiles": [
+    "vendb",
+    "rack"
+   ]
+  },
+  "psup": {
+   "name": "Boxes & supplies",
+   "icon": "bag",
+   "text": "Wash supplies and packaging, and how much is left.",
+   "tiles": [
+    "prepst"
+   ]
+  },
+  "auto": {
+   "name": "Automation",
+   "icon": "gear",
+   "text": "A machine for each step.",
+   "tiles": [
+    "conveyor",
+    "prepline",
+    "packline",
+    "vending"
+   ]
+  },
+  "ptools": {
+   "name": "Product tools",
+   "icon": "tray",
+   "goes_to": "crew/tools"
+  },
+  "rack": {
+   "name": "Storage rack III",
+   "icon": "box",
+   "text": "Each product has its own space.",
+   "subtitle": "500 each",
+   "facts": [
+    {
+     "label": "Beans",
+     "value": "0 of 500 lb"
+    },
+    {
+     "label": "Corn",
+     "value": "0 of 500 lb"
+    },
+    {
+     "label": "Eggs",
+     "value": "0 of 41 doz"
+    }
+   ],
+   "tiles": [
+    "watch",
+    "fresh",
+    "mvrack"
+   ]
+  },
+  "watch": {
+   "name": "See the rack",
+   "icon": "eye",
+   "text": "Takes you to the rack on the farm.",
+   "goes_to": "farm"
+  },
+  "visit": {
+   "name": "See the stand",
+   "icon": "eye",
+   "goes_to": "farm"
+  },
+  "by0": {
+   "name": "Co-op",
+   "icon": "team",
+   "text": "Pays 84% of the bulk price.",
+   "needs": "5 acres",
+   "facts": [
+    {
+     "label": "Regular order",
+     "value": "36 every 7 days"
+    },
+    {
+     "label": "Pickup window",
+     "value": "3 days"
+    }
+   ],
+   "list_values": [
+    "84%",
+    "36 items"
+   ]
+  },
+  "by1": {
+   "name": "Restaurant",
+   "icon": "fork",
+   "text": "Pays 95% of the bulk price.",
+   "needs": "5 acres",
+   "facts": [
+    {
+     "label": "Regular order",
+     "value": "96 every 7 days"
+    }
+   ],
+   "list_values": [
+    "95%",
+    "96 items"
+   ]
+  },
+  "by2": {
+   "name": "Grocery store",
+   "icon": "bag",
+   "text": "Pays 88% of the bulk price.",
+   "needs": "5 acres",
+   "facts": [
+    {
+     "label": "Regular order",
+     "value": "192 every 7 days"
+    }
+   ],
+   "list_values": [
+    "88%",
+    "192 items"
+   ]
+  },
+  "by3": {
+   "name": "Distributor",
+   "icon": "ware",
+   "text": "Pays 78% and takes the most at once.",
+   "needs": "5 acres",
+   "facts": [
+    {
+     "label": "Regular order",
+     "value": "384 every 7 days"
+    }
+   ],
+   "list_values": [
+    "78%",
+    "384 items"
+   ]
+  },
+  "by4": {
+   "name": "Egg buyer",
+   "icon": "egg",
+   "text": "Pays 86% of the bulk price.",
+   "needs": "5 acres",
+   "facts": [
+    {
+     "label": "Regular order",
+     "value": "120 every 7 days"
+    }
+   ],
+   "list_values": [
+    "86%",
+    "120 items"
+   ]
+  },
+  "by5": {
+   "name": "Butcher",
+   "icon": "steak",
+   "text": "Pays 97%, the best rate.",
+   "needs": "5 acres",
+   "facts": [
+    {
+     "label": "Regular order",
+     "value": "24 every 7 days"
+    }
+   ],
+   "list_values": [
+    "97%",
+    "24 items"
+   ]
+  },
+  "by6": {
+   "name": "Dairy",
+   "icon": "milk",
+   "text": "Pays 93% of the bulk price.",
+   "needs": "5 acres",
+   "facts": [
+    {
+     "label": "Regular order",
+     "value": "240 every 7 days"
+    }
+   ],
+   "list_values": [
+    "93%",
+    "240 items"
+   ]
+  },
+  "by7": {
+   "name": "Live auction",
+   "icon": "gavel",
+   "text": "Sell animals to the highest bidder.",
+   "needs": "5 acres",
+   "list_values": [
+    "Bids",
+    "One-time"
+   ]
+  },
+  "boxes": {
+   "name": "Farm boxes",
+   "icon": "bag",
+   "text": "Weekly boxes sent straight to families. Pays 10% extra and costs $11,500 to set up.",
+   "needs": "250 acres, warehouse"
+  },
+  "coopord": {
+   "name": "Co-op orders",
+   "icon": "doc",
+   "text": "Join the co-op first. Orders also need a processing barn.",
+   "needs": "5 acres",
+   "tiles": [
+    "bizfam"
+   ]
+  },
+  "buycmp": {
+   "name": "Compare buyers",
+   "icon": "scale",
+   "text": "Who pays best for what you have right now.",
+   "button": "Compare"
+  },
+  "vending": {
+   "name": "Vending machine",
+   "icon": "vend",
+   "short": "Sells beans, corn or eggs by itself.",
+   "subtitle": "$2,000",
+   "goes_to": "sell/places"
+  },
+  "vendb": {
+   "name": "Bean machine",
+   "icon": "vend",
+   "text": "Sells beans by itself. Holds 200 lb. One level 2 seller can look after three machines.",
+   "subtitle": "$2,000",
+   "button": "Buy · $2,000"
+  },
+  "vendc": {
+   "name": "Corn machine",
+   "icon": "vend",
+   "text": "Sells corn by itself. Holds 200 lb.",
+   "subtitle": "$2,000",
+   "button": "Buy · $2,000"
+  },
+  "vende": {
+   "name": "Egg machine",
+   "icon": "vend",
+   "text": "Sells eggs by itself. Holds 20 dozen.",
+   "subtitle": "$2,000",
+   "button": "Buy · $2,000"
+  },
+  "market": {
+   "name": "Farmers market",
+   "icon": "tent",
+   "text": "Drive a load to town on market days.",
+   "subtitle": "$58 a trip",
+   "needs": "5 acres, barn, level 3 seller",
+   "facts": [
+    {
+     "label": "Each trip",
+     "value": "$58"
+    }
+   ],
+   "tiles": [
+    "truck1"
+   ]
+  },
+  "shopoff": {
+   "name": "Shop in town",
+   "icon": "store",
+   "text": "Your own shop, open every day.",
+   "subtitle": "$54 a trip",
+   "needs": "25 acres, warehouse, level 4 seller",
+   "facts": [
+    {
+     "label": "Each trip",
+     "value": "$54"
+    },
+    {
+     "label": "Every month",
+     "value": "$1,959.33"
+    }
+   ],
+   "tiles": [
+    "truck2"
+   ]
+  },
+  "truck1": {
+   "name": "Farm truck",
+   "icon": "truck",
+   "text": "Carries 500. Needed for the farmers market.",
+   "subtitle": "$12,500",
+   "needs": "5 acres"
+  },
+  "truck2": {
+   "name": "Box truck",
+   "icon": "truck",
+   "text": "Carries 480. Needed for the shop in town.",
+   "subtitle": "$28,000",
+   "needs": "25 acres"
+  },
+  "rplace": {
+   "name": "By place",
+   "icon": "stall",
+   "text": "What each place to sell brought in.",
+   "facts": [
+    {
+     "label": "Farm stand",
+     "value": "$4,829.05"
+    },
+    {
+     "label": "Machines",
+     "value": "$0"
+    },
+    {
+     "label": "Market",
+     "value": "$0"
+    },
+    {
+     "label": "Shop in town",
+     "value": "$0"
+    }
+   ]
+  },
+  "rprod": {
+   "name": "By product",
+   "icon": "bean",
+   "text": "Profit for each thing you grow.",
+   "button": "See the list"
+  },
+  "rorders": {
+   "name": "Past orders",
+   "icon": "doc",
+   "text": "Every order you’ve filled."
+  },
+  "ractiv": {
+   "name": "Latest sales",
+   "icon": "clock",
+   "text": "What just sold, and for how much.",
+   "facts": [
+    {
+     "label": "Sold locally",
+     "value": "1,800 lb"
+    }
+   ]
+  },
+  "w_ivy": {
+   "name": "Ivy",
+   "icon": "crew",
+   "text": "Grower, level 1. Can dig, plant and water. Learns to harvest at level 2.",
+   "picture": "worker",
+   "warning": "Your only grower. Without Ivy, nobody tends the beds.",
+   "facts": [
+    {
+     "label": "Trust",
+     "value": "75 of 100"
+    },
+    {
+     "label": "Pay",
+     "value": "1% of sales"
+    },
+    {
+     "label": "Next level",
+     "value": "2 XP to go"
+    }
+   ],
+   "tiles": [
+    "pref",
+    "promo",
+    "train",
+    "raise",
+    "spec1",
+    "spec2",
+    "mvteam",
+    "layoff",
+    "lead"
+   ]
+  },
+  "w_leo": {
+   "name": "Leo",
+   "icon": "crew",
+   "text": "Packer, level 2. Waiting for beans to come in.",
+   "picture": "packer",
+   "facts": [
+    {
+     "label": "Trust",
+     "value": "75 of 100"
+    },
+    {
+     "label": "Now",
+     "value": "Waiting"
+    }
+   ],
+   "tiles": [
+    "pref",
+    "promo",
+    "train",
+    "raise",
+    "spec1",
+    "spec2",
+    "mvteam",
+    "layoff",
+    "lead"
+   ]
+  },
+  "w_june": {
+   "name": "June",
+   "icon": "crew",
+   "text": "Seller, level 1. Nothing on the shelf to sell.",
+   "picture": "worker",
+   "facts": [
+    {
+     "label": "Trust",
+     "value": "75 of 100"
+    },
+    {
+     "label": "Now",
+     "value": "Waiting"
+    }
+   ],
+   "tiles": [
+    "pref",
+    "promo",
+    "train",
+    "raise",
+    "spec1",
+    "spec2",
+    "mvteam",
+    "layoff",
+    "lead"
+   ]
+  },
+  "pref": {
+   "name": "Favorite job",
+   "icon": "list",
+   "text": "What they do first when there’s a choice.",
+   "subtitle": "Automatic",
+   "choices": [
+    "Automatic",
+    "Soil",
+    "Plant",
+    "Water"
+   ]
+  },
+  "promo": {
+   "name": "Promote",
+   "icon": "star",
+   "text": "Level 2 growers can harvest. Ivy needs 2 more XP. Pay goes from 1% to 1.5% of what they handle.",
+   "subtitle": "$75",
+   "needs": "2 more XP"
+  },
+  "train": {
+   "name": "Train together",
+   "icon": "cap",
+   "text": "Takes 40 seconds. Up to 2 XP and 10 trust. You both work 25% slower until it’s done.",
+   "subtitle": "$60",
+   "button": "Train · $60"
+  },
+  "raise": {
+   "name": "Give a raise",
+   "icon": "bill",
+   "text": "20 trust now and 6 more each month.",
+   "subtitle": "$40 a month",
+   "button": "Raise · $40 a month"
+  },
+  "spec1": {
+   "name": "Harvest course",
+   "icon": "pick",
+   "text": "Picks 5% faster per rank. Ranks come at 10, 40 and 100 jobs.",
+   "subtitle": "$60",
+   "facts": [
+    {
+     "label": "Progress",
+     "value": "0 of 100"
+    }
+   ],
+   "button": "Start · $60"
+  },
+  "spec2": {
+   "name": "Machine course",
+   "icon": "wrench",
+   "text": "Repairs cost 5% less per rank. Ranks come at 10, 40 and 100 jobs.",
+   "subtitle": "$60",
+   "facts": [
+    {
+     "label": "Progress",
+     "value": "0 of 100"
+    }
+   ],
+   "button": "Start · $60"
+  },
+  "mvteam": {
+   "name": "Change team",
+   "icon": "spin",
+   "text": "Moves them to another team. Courses stay with them.",
+   "subtitle": "$25",
+   "button": "Move · $25",
+   "choices": [
+    "Crops",
+    "Animals",
+    "Packing",
+    "Sales"
+   ]
+  },
+  "layoff": {
+   "name": "Let go",
+   "icon": "bye",
+   "text": "The others lose 20 trust. Below 70, they slow down.",
+   "button": "Let go"
+  },
+  "lead": {
+   "name": "Team leader",
+   "icon": "medal",
+   "text": "Trusted workers can lead an area later on.",
+   "needs": "250 acres, manager"
+  },
+  "h1": {
+   "name": "Grower",
+   "icon": "grow",
+   "text": "Digs, plants and waters. Harvests at level 2, and grows 15% more at level 4.",
+   "subtitle": "$90",
+   "facts": [
+    {
+     "label": "Busiest day",
+     "value": "0%"
+    },
+    {
+     "label": "Left this month after",
+     "value": "$58.34"
+    }
+   ],
+   "button": "Hire · $90",
+   "list_values": [
+    "1 on team"
+   ]
+  },
+  "h2": {
+   "name": "Animal keeper",
+   "icon": "hen",
+   "text": "Looks after birds.",
+   "subtitle": "$90",
+   "facts": [
+    {
+     "label": "On the team",
+     "value": "0"
+    }
+   ],
+   "button": "Hire · $90",
+   "list_values": [
+    "None"
+   ]
+  },
+  "h3": {
+   "name": "Packer",
+   "icon": "sink",
+   "text": "Washes and packs.",
+   "subtitle": "$90",
+   "facts": [
+    {
+     "label": "Busiest day",
+     "value": "0%"
+    }
+   ],
+   "button": "Hire · $90",
+   "list_values": [
+    "1 on team"
+   ]
+  },
+  "h4": {
+   "name": "Seller",
+   "icon": "stall",
+   "text": "Runs the stand, machines and market.",
+   "subtitle": "$90",
+   "facts": [
+    {
+     "label": "Busiest day",
+     "value": "0%"
+    }
+   ],
+   "button": "Hire · $90",
+   "list_values": [
+    "1 on team"
+   ]
+  },
+  "hadvice": {
+   "name": "Who to hire",
+   "icon": "bulb",
+   "text": "Look at Sales again after the next harvest. Nobody has had to wait in the last 36 checks.",
+   "facts": [
+    {
+     "label": "Safe to spend on hiring",
+     "value": "$300.56 a month"
+    }
+   ]
+  },
+  "hcmp": {
+   "name": "Compare staff plans",
+   "icon": "scale",
+   "text": "Ranks each hire by what it earns back in 180 days, including planting beds at different times.",
+   "button": "Compare"
+  },
+  "hrev": {
+   "name": "Hiring checks",
+   "icon": "eye",
+   "text": "After three harvests the game tells you if each team needs another person.",
+   "subtitle": "0 of 3",
+   "facts": [
+    {
+     "label": "Crops",
+     "value": "1 of 3"
+    },
+    {
+     "label": "Packing",
+     "value": "1 of 3"
+    },
+    {
+     "label": "Sales",
+     "value": "1 of 3"
+    }
+   ]
+  },
+  "mgr": {
+   "name": "Farm manager",
+   "icon": "crew",
+   "text": "Runs the day for you. Promote any worker to level 4 first.",
+   "needs": "Level 4 specialist",
+   "tiles": [
+    "m1",
+    "m2",
+    "m3",
+    "kitchen"
+   ]
+  },
+  "m1": {
+   "name": "Plans crops",
+   "icon": "cal",
+   "needs": "Manager"
+  },
+  "m2": {
+   "name": "Picks who buys first",
+   "icon": "scale",
+   "needs": "Manager"
+  },
+  "m3": {
+   "name": "Daily briefing",
+   "icon": "bulb",
+   "subtitle": "Free now",
+   "same_as": "brief"
+  },
+  "helpers": {
+   "name": "Builders",
+   "icon": "shop",
+   "text": "Extra hands that make building faster.",
+   "subtitle": "0 of 0",
+   "needs": "5 acres"
+  },
+  "conveyor": {
+   "name": "Sorting belt",
+   "icon": "conv",
+   "text": "Sorts what comes in from the field.",
+   "subtitle": "$600",
+   "button": "Buy · $600"
+  },
+  "prepline": {
+   "name": "Wash line",
+   "icon": "sink",
+   "text": "Washes by itself.",
+   "subtitle": "$2,500",
+   "button": "Buy · $2,500"
+  },
+  "packline": {
+   "name": "Packing machine",
+   "icon": "box",
+   "text": "Packs by itself.",
+   "subtitle": "$5,000",
+   "button": "Buy · $5,000"
+  },
+  "t1": {
+   "name": "Bean tray",
+   "icon": "tray",
+   "text": "Beans move through 12.5% faster.",
+   "owned": true
+  },
+  "t2": {
+   "name": "Corn cradle",
+   "icon": "corn",
+   "text": "Grades ears of corn faster.",
+   "subtitle": "$65",
+   "button": "Buy · $65"
+  },
+  "t3": {
+   "name": "Egg light",
+   "icon": "egg",
+   "text": "Checks eggs faster.",
+   "subtitle": "$45",
+   "button": "Buy · $45"
+  },
+  "c1": {
+   "name": "Small cart",
+   "icon": "cart",
+   "text": "Carry more on each trip.",
+   "needs": "5 acres"
+  },
+  "c2": {
+   "name": "Big cart",
+   "icon": "cart",
+   "text": "Carry more on each trip.",
+   "needs": "25 acres"
+  },
+  "c3": {
+   "name": "Hauler",
+   "icon": "truck",
+   "text": "Carry more on each trip.",
+   "needs": "100 acres"
+  },
+  "prepup": {
+   "name": "Bigger prep shed",
+   "icon": "up",
+   "text": "The next shed size needs more land.",
+   "needs": "5 acres"
+  },
+  "pond": {
+   "name": "Farm pond",
+   "icon": "pond",
+   "text": "Opens when you move to 5 acres.",
+   "needs": "5 acres"
+  },
+  "inprog": {
+   "name": "Being built",
+   "icon": "shop",
+   "text": "Building work and repairs show up here with time left.",
+   "subtitle": "Nothing"
+  },
+  "mvshed": {
+   "name": "Move shed & stand",
+   "icon": "move",
+   "text": "Moving costs half of what it cost to build.",
+   "subtitle": "$900",
+   "opens_move_mode": true
+  },
+  "mvrack": {
+   "name": "Move the rack",
+   "icon": "move",
+   "subtitle": "$37.50",
+   "opens_move_mode": true
+  },
+  "mvcoop": {
+   "name": "Move the coop",
+   "icon": "move",
+   "subtitle": "$225",
+   "opens_move_mode": true
+  },
+  "mvnurse": {
+   "name": "Move the nursery",
+   "icon": "move",
+   "subtitle": "$75",
+   "opens_move_mode": true
+  },
+  "landcmp": {
+   "name": "Upgrade first?",
+   "icon": "scale",
+   "text": "Compares improving this acre with moving now.",
+   "button": "Compare"
+  },
+  "landnew": {
+   "name": "New at 5 acres",
+   "icon": "farm",
+   "text": "What opens up when you move.",
+   "tiles": [
+    "by0",
+    "market",
+    "pond",
+    "prepup",
+    "c1",
+    "helpers",
+    "bizfam"
+   ]
+  },
+  "landsale": {
+   "name": "Moving sale",
+   "icon": "tag",
+   "text": "Sell your stock and animals before you go. Nothing to sell yet.",
+   "subtitle": "Off"
+  },
+  "landbud": {
+   "name": "Can I afford it?",
+   "icon": "bill",
+   "text": "Your monthly money has to cover the new payment.",
+   "subtitle": "Short",
+   "facts": [
+    {
+     "label": "New payment",
+     "value": "$4,774.60",
+     "bad": true
+    },
+    {
+     "label": "Extra needed a month",
+     "value": "$2,349.60",
+     "bad": true
+    }
+   ]
+  },
+  "landcash": {
+   "name": "Cash for 2 harvests",
+   "icon": "chart",
+   "text": "Checks that your money lasts through two harvests on the new farm."
+  },
+  "landclose": {
+   "name": "Closing costs",
+   "icon": "doc",
+   "text": "Fees for buying the new place.",
+   "subtitle": "3%",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$674,240"
+    },
+    {
+     "label": "Down payment",
+     "value": "$20,227.20"
+    },
+    {
+     "label": "Due on the day",
+     "value": "$40,454.40"
+    }
+   ]
+  },
+  "landdes": {
+   "name": "Plan the new farm",
+   "icon": "layout",
+   "text": "Lay out the next farm before you buy it.",
+   "button": "Start planning"
+  },
+  "records": {
+   "name": "Farm records",
+   "icon": "medal",
+   "text": "Your best harvests, sales and days."
+  },
+  "bizfam": {
+   "name": "Family business",
+   "icon": "team",
+   "text": "Join the co-op for $180. After $800 in sales, $1,200 turns it into a company and a sales specialist can ship extras by itself.",
+   "needs": "5 acres",
+   "facts": [
+    {
+     "label": "Now",
+     "value": "Independent farm"
+    }
+   ]
+  },
+  "evenings": {
+   "name": "Family evenings",
+   "icon": "moon",
+   "text": "Every third day. Health doesn’t drop while you’re away from the game.",
+   "subtitle": "+7 each",
+   "button": "Plan evenings"
+  },
+  "dog": {
+   "name": "Adopt a dog",
+   "icon": "dog",
+   "text": "Adds 8 to family health.",
+   "subtitle": "$80",
+   "health": "+8",
+   "button": "Adopt · $80"
+  },
+  "sibling": {
+   "name": "New sibling",
+   "icon": "baby",
+   "text": "Adds 9 to family health.",
+   "subtitle": "$240",
+   "health": "+9",
+   "button": "Welcome · $240"
+  },
+  "vacation": {
+   "name": "Vacation",
+   "icon": "trip",
+   "text": "Adds 20. Alex and the kids are away for two days. The crew keeps working.",
+   "subtitle": "$250",
+   "health": "+20",
+   "button": "Go · $250"
+  },
+  "porch": {
+   "name": "Front porch",
+   "icon": "bench",
+   "text": "Adds 12. It moves with you.",
+   "subtitle": "$1,750",
+   "health": "+12",
+   "button": "Build · $1,750"
+  },
+  "club": {
+   "name": "Garden club",
+   "icon": "flower",
+   "text": "Adds 6.",
+   "subtitle": "$180",
+   "health": "+6",
+   "button": "Join · $180"
+  },
+  "parks": {
+   "name": "National parks",
+   "icon": "tree",
+   "text": "Adds 18. Alex and the kids miss four days of farm work.",
+   "subtitle": "$1,200",
+   "health": "+18",
+   "button": "Go · $1,200"
+  },
+  "goal": {
+   "name": "Family goal",
+   "icon": "star",
+   "text": "Reach it together for 10 health.",
+   "subtitle": "Pick one",
+   "choices": [
+    "Next farm",
+    "Greenhouse",
+    "Pay off loan"
+   ]
+  },
+  "retire": {
+   "name": "Retirement",
+   "icon": "pig",
+   "text": "Fill it and the family reaches full health. Money put in stays in.",
+   "subtitle": "$0 of $50,000",
+   "button": "Set aside · $500"
+  },
+  "custom": {
+   "name": "Decorate",
+   "icon": "paint",
+   "text": "Pay once, then switch looks for free. New looks open as you sell more.",
+   "tiles": [
+    "cu1",
+    "cu2",
+    "cu3",
+    "cu4",
+    "cu5"
+   ]
+  },
+  "cu1": {
+   "name": "House",
+   "icon": "farm",
+   "text": "Pick a look for the house.",
+   "subtitle": "Original"
+  },
+  "cu2": {
+   "name": "Garden",
+   "icon": "flower",
+   "text": "Pick a look for the garden.",
+   "subtitle": "Original"
+  },
+  "cu3": {
+   "name": "Gathering spot",
+   "icon": "bench",
+   "text": "Pick a look for the gathering spot.",
+   "subtitle": "Original"
+  },
+  "cu4": {
+   "name": "Dog",
+   "icon": "dog",
+   "text": "Pick a look for the dog.",
+   "subtitle": "Original"
+  },
+  "cu5": {
+   "name": "Vehicles",
+   "icon": "truck",
+   "text": "Pick a look for your vehicles.",
+   "subtitle": "Original"
+  },
+  "mprice": {
+   "name": "What if prices change?",
+   "icon": "tag",
+   "text": "See your money if prices go up or down.",
+   "choices": [
+    "Lower",
+    "Today",
+    "Higher"
+   ]
+  },
+  "mlast": {
+   "name": "Last month",
+   "icon": "clock",
+   "text": "You made about what the game expected.",
+   "subtitle": "$294.56",
+   "facts": [
+    {
+     "label": "Expected",
+     "value": "$300.56"
+    },
+    {
+     "label": "Actual",
+     "value": "$294.56"
+    }
+   ]
+  },
+  "mlimit": {
+   "name": "What’s holding you back",
+   "icon": "bulb",
+   "text": "Your crew can grow more than it can pack. Train a packer next.",
+   "subtitle": "Packing",
+   "tiles": [
+    "h3",
+    "train"
+   ]
+  },
+  "mstart": {
+   "name": "When to start?",
+   "icon": "cal",
+   "text": "Compares starting the bigger plan on different days.",
+   "button": "Compare dates"
+  },
+  "mplan": {
+   "name": "The bigger plan",
+   "icon": "up",
+   "text": "Four beds, trained crew, farming full time from day 31.",
+   "subtitle": "$3,436 a month",
+   "facts": [
+    {
+     "label": "One-time cost",
+     "value": "$2,525"
+    },
+    {
+     "label": "Cash in 6 months",
+     "value": "$27,222"
+    },
+    {
+     "label": "Extra after 6 months",
+     "value": "$16,286"
+    }
+   ],
+   "tiles": [
+    "go_build",
+    "go_jobs"
+   ]
+  },
+  "j_kitchen": {
+   "name": "Alex’s kitchen",
+   "icon": "pot",
+   "text": "Alex cooks with extra food once they farm full time.",
+   "needs": "Alex at home"
+  },
+  "extra": {
+   "name": "Pay extra",
+   "icon": "bank",
+   "text": "Anything extra comes straight off the loan, so you never pay interest on it.",
+   "facts": [
+    {
+     "label": "Your cash",
+     "value": "$9,132"
+    }
+   ],
+   "button": "Pay toward the loan",
+   "slider": true
+  },
+  "s0": {
+   "name": "Save",
+   "icon": "disk",
+   "text": "Saves this farm now.",
+   "button": "Save now"
+  },
+  "s1": {
+   "name": "My farms",
+   "icon": "farms",
+   "text": "Switch between saved farms.",
+   "subtitle": "1 saved"
+  },
+  "s2": {
+   "name": "Back up",
+   "icon": "save",
+   "text": "Saves a copy to your phone.",
+   "button": "Save a copy"
+  },
+  "s3": {
+   "name": "Restore",
+   "icon": "load",
+   "text": "Brings back a copy from your phone.",
+   "button": "Choose a file"
+  },
+  "s4": {
+   "name": "New farm",
+   "icon": "plus",
+   "text": "Starts fresh. Your other farms stay.",
+   "button": "Start"
+  },
+  "s5": {
+   "name": "Sound",
+   "icon": "sound",
+   "choices": [
+    "On",
+    "Off"
+   ]
+  },
+  "s6": {
+   "name": "Graphics & battery",
+   "icon": "batt",
+   "text": "Lower settings keep your phone cooler.",
+   "choices": [
+    "Battery",
+    "Balanced",
+    "Best"
+   ]
+  },
+  "s7": {
+   "name": "Updates",
+   "icon": "up",
+   "text": "Checks for a newer version.",
+   "subtitle": "Build 50",
+   "button": "Check now"
+  },
+  "s8": {
+   "name": "Send feedback",
+   "icon": "chat",
+   "text": "Tell the developer what you think.",
+   "button": "Write"
+  },
+  "s9": {
+   "name": "Play offline",
+   "icon": "help",
+   "text": "How to keep playing with no signal."
+  },
+  "p_bean": {
+   "name": "Beans",
+   "icon": "bean",
+   "text": "People at the stand want 21 lb and none is packed.",
+   "facts": [
+    {
+     "label": "Wanted now",
+     "value": "21 lb"
+    },
+    {
+     "label": "Packed",
+     "value": "0 lb"
+    },
+    {
+     "label": "Short by",
+     "value": "21 lb",
+     "bad": true
+    },
+    {
+     "label": "Price",
+     "value": "$2.72/lb"
+    },
+    {
+     "label": "Price trend",
+     "value": "Steady"
+    },
+    {
+     "label": "Past 12 lb in one order",
+     "value": "$0.37/lb"
+    }
+   ],
+   "tiles": [
+    "progress",
+    "prices",
+    "prio",
+    "delays",
+    "vstock",
+    "fresh"
+   ]
+  },
+  "p_corn": {
+   "name": "Corn",
+   "icon": "corn",
+   "text": "People at the stand want 39 lb and none is packed.",
+   "facts": [
+    {
+     "label": "Wanted now",
+     "value": "39 lb"
+    },
+    {
+     "label": "Packed",
+     "value": "0 lb"
+    },
+    {
+     "label": "Short by",
+     "value": "39 lb",
+     "bad": true
+    },
+    {
+     "label": "Price",
+     "value": "$1.33/lb"
+    },
+    {
+     "label": "Price trend",
+     "value": "Steady"
+    }
+   ],
+   "tiles": [
+    "progress",
+    "prices",
+    "prio",
+    "delays",
+    "vstock",
+    "fresh"
+   ]
+  },
+  "p_egg": {
+   "name": "Eggs",
+   "icon": "egg",
+   "text": "People at the stand want 2 dozen and none is packed.",
+   "facts": [
+    {
+     "label": "Wanted now",
+     "value": "2 dozen"
+    },
+    {
+     "label": "Packed",
+     "value": "0 dozen"
+    },
+    {
+     "label": "Short by",
+     "value": "2 dozen",
+     "bad": true
+    },
+    {
+     "label": "Price",
+     "value": "$4.62/doz"
+    },
+    {
+     "label": "Price trend",
+     "value": "Steady"
+    }
+   ],
+   "tiles": [
+    "progress",
+    "prices",
+    "prio",
+    "delays",
+    "vstock",
+    "fresh"
+   ]
+  },
+  "todo": {
+   "name": "To do",
+   "icon": "list"
+  },
+  "menu": {
+   "name": "Farm menu",
+   "icon": "menu",
+   "subtitle": "Paused while this is open",
+   "links": [
+    {
+     "name": "Family",
+     "value": "29% health",
+     "goes_to": "home/family"
+    },
+    {
+     "name": "Land",
+     "value": "1 acre",
+     "goes_to": "build/land"
+    },
+    {
+     "name": "Equipment",
+     "value": "Machines, tools, carts",
+     "goes_to": "crew/machines"
+    },
+    {
+     "name": "Farm manager",
+     "value": "Needs level 4",
+     "goes_to": "crew/manager"
+    },
+    {
+     "name": "Income",
+     "value": "$4,125",
+     "goes_to": "home/budget"
+    },
+    {
+     "name": "Bills",
+     "value": "$3,824",
+     "goes_to": "home/budget"
+    },
+    {
+     "name": "My farms",
+     "value": "1 saved",
+     "goes_to": "home/saves/s1"
+    },
+    {
+     "name": "Sound",
+     "value": "On",
+     "goes_to": "home/saves/s5"
+    },
+    {
+     "name": "Settings",
+     "value": "Battery, updates",
+     "goes_to": "home/saves"
+    }
+   ],
+   "button": "Save"
+  },
+  "search": {
+   "name": "Find anything",
+   "icon": "find"
+  },
+  "j_riley": {
+   "name": "Riley",
+   "icon": "crew",
+   "text": "Riley can start helping when you move to 5 acres.",
+   "needs": "5 acres",
+   "picture": "riley"
+  }
+ },
+ "old_to_new": {
+  "Farm menu": [
+   {
+    "old": "Family health",
+    "page": "home/family"
+   },
+   {
+    "old": "Land",
+    "page": "build/land"
+   },
+   {
+    "old": "Equipment",
+    "page": "crew/machines"
+   },
+   {
+    "old": "Farm manager",
+    "page": "crew/manager"
+   },
+   {
+    "old": "Income",
+    "page": "home/budget"
+   },
+   {
+    "old": "Bills",
+    "page": "home/budget"
+   },
+   {
+    "old": "My farms",
+    "page": "home/saves",
+    "feature": "s1"
+   },
+   {
+    "old": "Sound",
+    "page": "home/saves"
+   },
+   {
+    "old": "Settings",
+    "page": "home/saves"
+   },
+   {
+    "old": "Save",
+    "page": "home/saves",
+    "feature": "s0"
+   },
+   {
+    "old": "Paused while the menu is open",
+    "page": "farm",
+    "feature": "menu"
+   }
+  ],
+  "On the farm": [
+   {
+    "old": "Speed 1× 5× 15× 90×",
+    "page": "farm",
+    "view": "speed picker open"
+   },
+   {
+    "old": "Cash",
+    "page": "home/budget"
+   },
+   {
+    "old": "Net per month",
+    "page": "home/budget"
+   },
+   {
+    "old": "Weather",
+    "page": "grow/care"
+   },
+   {
+    "old": "Current job, progress and Next",
+    "page": "farm"
+   },
+   {
+    "old": "Daily briefing",
+    "page": "farm",
+    "feature": "brief"
+   },
+   {
+    "old": "Idle and Full badges",
+    "page": "farm"
+   },
+   {
+    "old": "Fit and zoom",
+    "page": "farm",
+    "view": "zoomed in"
+   },
+   {
+    "old": "Edit farm layout",
+    "page": "farm",
+    "view": "move buildings mode"
+   },
+   {
+    "old": "Inside the prep shed",
+    "page": "farm",
+    "feature": "b_shed"
+   },
+   {
+    "old": "Goods: use soon warning",
+    "page": "grow/supplies",
+    "feature": "fresh"
+   },
+   {
+    "old": "Supplies",
+    "page": "grow/supplies"
+   }
+  ],
+  "Beds": [
+   {
+    "old": "Harvest calendar",
+    "page": "grow/beds"
+   },
+   {
+    "old": "Harvest plan",
+    "page": "grow/beds",
+    "feature": "plan"
+   },
+   {
+    "old": "Harvest",
+    "page": "grow/beds"
+   },
+   {
+    "old": "Choose next crop",
+    "page": "grow/beds",
+    "feature": "nextcrop"
+   },
+   {
+    "old": "Three Sisters trial",
+    "page": "grow/beds",
+    "feature": "sisters"
+   },
+   {
+    "old": "Seed and compost",
+    "page": "grow/beds",
+    "feature": "seedcomp"
+   },
+   {
+    "old": "Drip irrigation",
+    "page": "grow/beds",
+    "feature": "drip"
+   },
+   {
+    "old": "Bed upgrade",
+    "page": "grow/beds",
+    "feature": "bedup"
+   },
+   {
+    "old": "Compare now or next harvest",
+    "page": "grow/beds",
+    "feature": "bedcmp"
+   },
+   {
+    "old": "More beds",
+    "page": "grow/beds",
+    "feature": "bed3"
+   }
+  ],
+  "Care": [
+   {
+    "old": "Today: weather and site checks",
+    "page": "grow/care"
+   },
+   {
+    "old": "Shade cloth",
+    "page": "grow/care",
+    "feature": "shade"
+   },
+   {
+    "old": "Drainage",
+    "page": "grow/care",
+    "feature": "drainage"
+   },
+   {
+    "old": "Windbreak",
+    "page": "grow/care",
+    "feature": "windb"
+   },
+   {
+    "old": "Water the roots",
+    "page": "grow/care",
+    "feature": "roots"
+   },
+   {
+    "old": "Why?",
+    "page": "grow/care",
+    "feature": "why"
+   },
+   {
+    "old": "Rotation plan",
+    "page": "grow/care",
+    "feature": "rot8"
+   },
+   {
+    "old": "Compost and soil",
+    "page": "grow/care",
+    "feature": "csoil"
+   },
+   {
+    "old": "Specialists",
+    "page": "grow/care",
+    "feature": "cspec"
+   },
+   {
+    "old": "Care records",
+    "page": "grow/care",
+    "feature": "crec"
+   }
+  ],
+  "Animals": [
+   {
+    "old": "Buy chicks",
+    "page": "grow/animals",
+    "feature": "chick1"
+   },
+   {
+    "old": "Buy three young",
+    "page": "grow/animals",
+    "feature": "chick3"
+   },
+   {
+    "old": "Rooster",
+    "page": "grow/animals",
+    "feature": "rooster"
+   },
+   {
+    "old": "Feed and bedding",
+    "page": "grow/animals",
+    "feature": "feedbed"
+   },
+   {
+    "old": "Feeder and drinker",
+    "page": "grow/animals",
+    "feature": "feeder"
+   },
+   {
+    "old": "Shelter earnings and payback",
+    "page": "grow/animals",
+    "feature": "coopearn"
+   },
+   {
+    "old": "Prices and sources",
+    "page": "grow/animals",
+    "feature": "aprices"
+   },
+   {
+    "old": "Livestock team",
+    "page": "grow/animals",
+    "feature": "ateam"
+   },
+   {
+    "old": "Coop upgrade",
+    "page": "grow/animals",
+    "feature": "coopup"
+   },
+   {
+    "old": "Coop: compare now or later",
+    "page": "grow/animals",
+    "feature": "coopcmp"
+   },
+   {
+    "old": "Nursery",
+    "page": "grow/animals",
+    "feature": "b_nursery"
+   },
+   {
+    "old": "Nursery upgrade",
+    "page": "grow/animals",
+    "feature": "nurseup"
+   },
+   {
+    "old": "Second coop",
+    "page": "grow/animals",
+    "feature": "coop2"
+   }
+  ],
+  "Supplies": [
+   {
+    "old": "Seed shed",
+    "page": "grow/supplies",
+    "feature": "seedshed"
+   },
+   {
+    "old": "Feed shed",
+    "page": "grow/supplies",
+    "feature": "feedshed"
+   },
+   {
+    "old": "Prep storage",
+    "page": "grow/supplies",
+    "feature": "prepst"
+   },
+   {
+    "old": "Compost bins",
+    "page": "grow/supplies",
+    "feature": "compostup"
+   },
+   {
+    "old": "Use surplus produce",
+    "page": "grow/supplies",
+    "feature": "surplus"
+   },
+   {
+    "old": "Spoilage and missed sales",
+    "page": "grow/supplies",
+    "feature": "spoil"
+   }
+  ],
+  "Packing": [
+   {
+    "old": "Intake",
+    "page": "sell/packing",
+    "feature": "st1"
+   },
+   {
+    "old": "Preparation",
+    "page": "sell/packing",
+    "feature": "st2"
+   },
+   {
+    "old": "Packing",
+    "page": "sell/packing",
+    "feature": "st3"
+   },
+   {
+    "old": "Sales bench",
+    "page": "sell/packing",
+    "feature": "st4"
+   },
+   {
+    "old": "Automation",
+    "page": "sell/packing",
+    "feature": "auto"
+   },
+   {
+    "old": "Product tools",
+    "page": "crew/tools"
+   },
+   {
+    "old": "Packed stock",
+    "page": "sell/packing",
+    "feature": "rack"
+   },
+   {
+    "old": "Prep supplies and packaging",
+    "page": "sell/packing",
+    "feature": "psup"
+   }
+  ],
+  "Sales": [
+   {
+    "old": "Demand by product",
+    "page": "sell/demand"
+   },
+   {
+    "old": "Waiting now, on shelf, short by",
+    "page": "sell/demand",
+    "feature": "p_bean"
+   },
+   {
+    "old": "Farm stand prices",
+    "page": "sell/demand",
+    "feature": "prices"
+   },
+   {
+    "old": "Regional prices",
+    "page": "sell/demand",
+    "feature": "prices"
+   },
+   {
+    "old": "Price trends",
+    "page": "sell/demand",
+    "feature": "p_corn"
+   },
+   {
+    "old": "Community offers",
+    "page": "sell/demand",
+    "feature": "offers"
+   },
+   {
+    "old": "Clearance",
+    "page": "sell/demand",
+    "feature": "clear"
+   },
+   {
+    "old": "Kitchen orders",
+    "page": "sell/demand",
+    "feature": "kitchen"
+   },
+   {
+    "old": "Discounts and waste",
+    "page": "sell/demand",
+    "feature": "waste"
+   },
+   {
+    "old": "Sales priority",
+    "page": "sell/demand",
+    "feature": "prio"
+   },
+   {
+    "old": "Checkout delays",
+    "page": "sell/demand",
+    "feature": "delays"
+   },
+   {
+    "old": "Packing progress",
+    "page": "sell/packing"
+   },
+   {
+    "old": "Buyers",
+    "page": "sell/buyers"
+   },
+   {
+    "old": "Live auction",
+    "page": "sell/buyers",
+    "feature": "by7"
+   },
+   {
+    "old": "Contracts",
+    "page": "sell/buyers",
+    "view": "Regular orders chosen"
+   },
+   {
+    "old": "Farm boxes",
+    "page": "sell/buyers",
+    "feature": "boxes"
+   },
+   {
+    "old": "Compare buyers",
+    "page": "sell/buyers",
+    "feature": "buycmp"
+   },
+   {
+    "old": "Vending",
+    "page": "sell/places",
+    "feature": "vendb"
+   },
+   {
+    "old": "Vending stock",
+    "page": "sell/places",
+    "feature": "vstock"
+   },
+   {
+    "old": "Farmers market",
+    "page": "sell/places",
+    "feature": "market"
+   },
+   {
+    "old": "Off-site store",
+    "page": "sell/places",
+    "feature": "shopoff"
+   },
+   {
+    "old": "Trucks",
+    "page": "sell/places",
+    "feature": "truck1"
+   },
+   {
+    "old": "Income by outlet",
+    "page": "sell/results",
+    "feature": "rplace"
+   },
+   {
+    "old": "Profit by product",
+    "page": "sell/results",
+    "feature": "rprod"
+   },
+   {
+    "old": "Order history",
+    "page": "sell/results",
+    "feature": "rorders"
+   },
+   {
+    "old": "Recent activity",
+    "page": "sell/results",
+    "feature": "ractiv"
+   },
+   {
+    "old": "Out of stock",
+    "page": "sell/results",
+    "feature": "missed"
+   },
+   {
+    "old": "Watch storage",
+    "page": "sell/packing",
+    "feature": "watch"
+   },
+   {
+    "old": "Visit the stand",
+    "page": "farm",
+    "feature": "b_stand"
+   }
+  ],
+  "Crew": [
+   {
+    "old": "Departments",
+    "page": "crew/people"
+   },
+   {
+    "old": "Worker: preferred task",
+    "page": "crew/people",
+    "feature": "pref"
+   },
+   {
+    "old": "Worker: promote",
+    "page": "crew/people",
+    "feature": "promo"
+   },
+   {
+    "old": "Worker: trust and support",
+    "page": "crew/people",
+    "feature": "w_ivy"
+   },
+   {
+    "old": "Worker: train with farmer",
+    "page": "crew/people",
+    "feature": "train"
+   },
+   {
+    "old": "Worker: raise",
+    "page": "crew/people",
+    "feature": "raise"
+   },
+   {
+    "old": "Worker: specialty courses",
+    "page": "crew/people",
+    "feature": "spec1"
+   },
+   {
+    "old": "Worker: move",
+    "page": "crew/people",
+    "feature": "mvteam"
+   },
+   {
+    "old": "Worker: lay off",
+    "page": "crew/people",
+    "feature": "layoff"
+   },
+   {
+    "old": "Area leadership",
+    "page": "crew/people",
+    "feature": "lead"
+   },
+   {
+    "old": "Hire by department",
+    "page": "crew/hiring"
+   },
+   {
+    "old": "Hiring advice",
+    "page": "crew/hiring",
+    "feature": "hadvice"
+   },
+   {
+    "old": "Compare staffing",
+    "page": "crew/hiring",
+    "feature": "hcmp"
+   },
+   {
+    "old": "Hiring reviews",
+    "page": "crew/hiring",
+    "feature": "hrev"
+   },
+   {
+    "old": "Manager: crop plans and sales priorities",
+    "page": "crew/manager",
+    "feature": "mgr"
+   },
+   {
+    "old": "Construction helpers",
+    "page": "crew/hiring",
+    "feature": "helpers"
+   },
+   {
+    "old": "Machines",
+    "page": "crew/machines"
+   },
+   {
+    "old": "Sorting conveyor",
+    "page": "crew/machines",
+    "feature": "conveyor"
+   },
+   {
+    "old": "Prep line",
+    "page": "crew/machines",
+    "feature": "prepline"
+   },
+   {
+    "old": "Packing line",
+    "page": "crew/machines",
+    "feature": "packline"
+   },
+   {
+    "old": "Bean, corn and egg tools",
+    "page": "crew/tools"
+   },
+   {
+    "old": "Carts",
+    "page": "crew/tools"
+   }
+  ],
+  "Build and land": [
+   {
+    "old": "Catalog",
+    "page": "build/shop"
+   },
+   {
+    "old": "Projects in progress",
+    "page": "build/shop",
+    "feature": "inprog"
+   },
+   {
+    "old": "Farm pond",
+    "page": "build/shop",
+    "feature": "pond"
+   },
+   {
+    "old": "Prep shed upgrade",
+    "page": "build/shop",
+    "feature": "prepup"
+   },
+   {
+    "old": "Upkeep: buildings",
+    "page": "build/upkeep"
+   },
+   {
+    "old": "Upkeep: equipment",
+    "page": "build/upkeep",
+    "view": "Equipment chosen"
+   },
+   {
+    "old": "Move a building",
+    "page": "farm",
+    "view": "move buildings mode"
+   },
+   {
+    "old": "Move to 5 acres",
+    "page": "build/land"
+   },
+   {
+    "old": "Down payment",
+    "page": "build/land"
+   },
+   {
+    "old": "Moving sale",
+    "page": "build/land",
+    "feature": "landsale"
+   },
+   {
+    "old": "Monthly budget check",
+    "page": "build/land",
+    "feature": "landbud"
+   },
+   {
+    "old": "Cash through two harvests",
+    "page": "build/land",
+    "feature": "landcash"
+   },
+   {
+    "old": "Closing details",
+    "page": "build/land",
+    "feature": "landclose"
+   },
+   {
+    "old": "New at 5 acres",
+    "page": "build/land",
+    "feature": "landnew"
+   },
+   {
+    "old": "Compare upgrades before moving",
+    "page": "build/land",
+    "feature": "landcmp"
+   },
+   {
+    "old": "Design the next farm",
+    "page": "build/land",
+    "feature": "landdes"
+   },
+   {
+    "old": "Region map",
+    "page": "build/map"
+   },
+   {
+    "old": "Farm records",
+    "page": "build/map",
+    "feature": "records"
+   },
+   {
+    "old": "Family business",
+    "page": "build/map",
+    "feature": "bizfam"
+   },
+   {
+    "old": "Co-op orders",
+    "page": "sell/buyers",
+    "feature": "coopord"
+   }
+  ],
+  "Home": [
+   {
+    "old": "Family goal",
+    "page": "home/family",
+    "feature": "goal"
+   },
+   {
+    "old": "Family evenings",
+    "page": "home/family",
+    "feature": "evenings"
+   },
+   {
+    "old": "Dog",
+    "page": "home/family",
+    "feature": "dog"
+   },
+   {
+    "old": "Sibling",
+    "page": "home/family",
+    "feature": "sibling"
+   },
+   {
+    "old": "Vacation",
+    "page": "home/family",
+    "feature": "vacation"
+   },
+   {
+    "old": "Family porch",
+    "page": "home/family",
+    "feature": "porch"
+   },
+   {
+    "old": "Garden club",
+    "page": "home/family",
+    "feature": "club"
+   },
+   {
+    "old": "National parks",
+    "page": "home/family",
+    "feature": "parks"
+   },
+   {
+    "old": "Retirement fund",
+    "page": "home/family",
+    "feature": "retire"
+   },
+   {
+    "old": "Customize homestead",
+    "page": "home/family",
+    "feature": "custom"
+   },
+   {
+    "old": "Budget: 30 days",
+    "page": "home/budget"
+   },
+   {
+    "old": "Budget: 6 months",
+    "page": "home/budget",
+    "view": "6 months chosen"
+   },
+   {
+    "old": "Budget: expansion",
+    "page": "home/budget",
+    "view": "Bigger plan chosen"
+   },
+   {
+    "old": "Room to spend",
+    "page": "home/budget"
+   },
+   {
+    "old": "Price scenarios",
+    "page": "home/budget",
+    "feature": "mprice"
+   },
+   {
+    "old": "Last month’s change",
+    "page": "home/budget",
+    "feature": "mlast"
+   },
+   {
+    "old": "Current limit",
+    "page": "home/budget",
+    "feature": "mlimit"
+   },
+   {
+    "old": "Compare start dates",
+    "page": "home/budget",
+    "feature": "mstart"
+   },
+   {
+    "old": "Your job",
+    "page": "home/jobs"
+   },
+   {
+    "old": "Alex and Riley",
+    "page": "home/jobs"
+   },
+   {
+    "old": "Alex’s kitchen",
+    "page": "home/jobs",
+    "feature": "j_kitchen"
+   },
+   {
+    "old": "Mortgage and PMI",
+    "page": "home/loan"
+   },
+   {
+    "old": "Extra principal",
+    "page": "home/loan",
+    "feature": "extra"
+   },
+   {
+    "old": "Backup, restore and import",
+    "page": "home/saves",
+    "feature": "s2"
+   },
+   {
+    "old": "New farm",
+    "page": "home/saves",
+    "feature": "s4"
+   },
+   {
+    "old": "Graphics and battery",
+    "page": "home/saves",
+    "feature": "s6"
+   },
+   {
+    "old": "Updates",
+    "page": "home/saves",
+    "feature": "s7"
+   },
+   {
+    "old": "Feedback",
+    "page": "home/saves",
+    "feature": "s8"
+   },
+   {
+    "old": "Offline help",
+    "page": "home/saves",
+    "feature": "s9"
+   }
+  ]
+ }
+}
